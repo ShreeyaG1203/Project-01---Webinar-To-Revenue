@@ -1,0 +1,9 @@
+webinar_id,webinar_title,webinar_date,duration_min,topic_category
+W01,RevOps 101,2026-02-15,60,Foundations
+W02,CRM Hygiene Masterclass,2026-03-15,45,CRM
+W03,Lead Scoring Workshop,2026-04-15,60,Lead Mgmt
+W04,Attribution Basics,2026-05-15,45,Analytics
+W05,Automating Follow-ups,2026-06-15,60,Automation
+W06,Pipeline Forecasting,2026-07-15,60,Analytics
+W07,AI for Sales Ops,2026-08-15,45,AI
+W08,Webinar ROI Playbook,2026-09-15,60,Analytics

@@ -1,0 +1,49 @@
+campaign_id,webinar_id,acquisition_source,cost_per_registration
+CW01LI,W01,LinkedIn Ads,40
+CW01EM,W01,Email Newsletter,5
+CW01OR,W01,Organic Search,3
+CW01PA,W01,Partner Referral,12
+CW01DI,W01,Direct,0
+CW01GO,W01,Google Ads,30
+CW02LI,W02,LinkedIn Ads,40
+CW02EM,W02,Email Newsletter,5
+CW02OR,W02,Organic Search,3
+CW02PA,W02,Partner Referral,12
+CW02DI,W02,Direct,0
+CW02GO,W02,Google Ads,30
+CW03LI,W03,LinkedIn Ads,40
+CW03EM,W03,Email Newsletter,5
+CW03OR,W03,Organic Search,3
+CW03PA,W03,Partner Referral,12
+CW03DI,W03,Direct,0
+CW03GO,W03,Google Ads,30
+CW04LI,W04,LinkedIn Ads,40
+CW04EM,W04,Email Newsletter,5
+CW04OR,W04,Organic Search,3
+CW04PA,W04,Partner Referral,12
+CW04DI,W04,Direct,0
+CW04GO,W04,Google Ads,30
+CW05LI,W05,LinkedIn Ads,40
+CW05EM,W05,Email Newsletter,5
+CW05OR,W05,Organic Search,3
+CW05PA,W05,Partner Referral,12
+CW05DI,W05,Direct,0
+CW05GO,W05,Google Ads,30
+CW06LI,W06,LinkedIn Ads,40
+CW06EM,W06,Email Newsletter,5
+CW06OR,W06,Organic Search,3
+CW06PA,W06,Partner Referral,12
+CW06DI,W06,Direct,0
+CW06GO,W06,Google Ads,30
+CW07LI,W07,LinkedIn Ads,40
+CW07EM,W07,Email Newsletter,5
+CW07OR,W07,Organic Search,3
+CW07PA,W07,Partner Referral,12
+CW07DI,W07,Direct,0
+CW07GO,W07,Google Ads,30
+CW08LI,W08,LinkedIn Ads,40
+CW08EM,W08,Email Newsletter,5
+CW08OR,W08,Organic Search,3
+CW08PA,W08,Partner Referral,12
+CW08DI,W08,Direct,0
+CW08GO,W08,Google Ads,30

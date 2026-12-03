@@ -1,0 +1,826 @@
+lead_id,webinar_id,acquisition_source,job_role,company_size,registration_date,email,marketing_consent,attended,minutes_watched,asked_question,replay_clicked,engagement_score,meeting_booked,opportunity_created,deal_won,deal_value
+L0001,W01,Email Newsletter,Operations Manager,201-1000,2026-02-07,lead1@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0002,W07,Google Ads,Operations Manager,11-50,2026-07-25,lead2@example.com,No,0,0,0,0,0,0,0,0,0
+L0003,W06,Direct,Analyst,1000+,2026-07-14,lead3@example.com,No,0,0,0,1,15,0,0,0,0
+L0004,W04,linkedin ads,Operations Manager,51-200,2026-05-04,lead4@example.com,Yes,1,25,1,0,67,0,0,0,0
+L0005,W04,linkedin ads,Marketing Manager,1-10,2026-05-02,lead5@example.com,No,0,0,0,0,0,0,0,0,0
+L0006,W07,Google Ads,Marketing Manager,201-1000,2026-08-13,lead6@example.com,,1,13,0,0,32,0,0,0,0
+L0007,W01,Email Newsletter,Operations Manager,11-50,2026-02-05,lead7@example.com,Yes,1,51,0,0,54,0,0,0,0
+L0008,W06,Direct,Founder/CEO,1-10,2026-07-02,lead8@example.com,Yes,1,34,0,0,43,1,1,0,0
+L0009,W02,LinkedIn Ads,Sales Manager,1-10,2026-03-02,lead9@example.com,Yes,1,21,0,0,39,1,1,0,0
+L0010,W01,Google Ads,Sales Manager,51-200,2026-02-12,lead10@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0011,W05,Partner Referral,Analyst,1-10,2026-06-09,lead11@example.com,Yes,1,38,0,0,45,0,0,0,0
+L0012,W08,Partner Referral,Analyst,11-50,2026-09-09,lead12@example.com,Yes,1,36,0,0,44,0,0,0,0
+L0013,W06,LinkedIn Ads,,1-10,2026-07-01,lead13@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0014,W07,Google Ads,Sales Manager,11-50,2026-08-08,lead14@example.com,Yes,1,35,0,0,51,0,0,0,0
+L0015,W06,LinkedIn Ads,,11-50,2026-07-02,lead15@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0016,W07,Email Newsletter,Founder/CEO,51-200,2026-07-30,lead16@example.com,Yes,1,32,0,0,48,0,0,0,0
+L0017,W05,LinkedIn Ads,Sales Manager,11-50,2026-05-29,lead17@example.com,Yes,1,53,0,0,55,0,0,0,0
+L0018,W02,Direct,Operations Manager,1-10,2026-03-11,lead18@example.com,Yes,1,31,0,0,48,0,0,0,0
+L0019,W07,LinkedIn Ads,Operations Manager,51-200,2026-07-27,lead19@example.com,Yes,1,37,0,0,53,0,0,0,0
+L0020,W04,Google Ads,Marketing Manager,11-50,2026-05-11,lead20@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0021,W05,Email newsletter ,Marketing Manager,51-200,2026-06-14,lead21@example.com,Yes,1,32,0,0,41,0,0,0,0
+L0022,W03,LinkedIn Ads,Marketing Manager,1-10,2026-04-14,lead22@example.com,Yes,1,51,1,0,79,1,0,0,0
+L0023,W02,LinkedIn Ads,Student/Other,1-10,2026-03-10,lead23@example.com,Yes,1,19,0,0,37,0,0,0,0
+L0024,W08,LinkedIn Ads,Operations Manager,11-50,2026-08-27,lead24@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0025,W07,Email newsletter ,Marketing Manager,11-50,2026-08-10,lead25@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0026,W06,Direct,Student/Other,11-50,2026-06-30,lead26@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0027,W04,Email Newsletter,Founder/CEO,201-1000,06/05/2026,lead27@example.com,Yes,0,0,0,0,0,1,0,0,0
+L0028,W07,Direct,Founder/CEO,11-50,2026-08-14,lead28@example.com,,0,0,0,0,0,0,0,0,0
+L0029,W05,LinkedIn Ads,Student/Other,51-200,2026-06-05,lead29@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0030,W04,Direct,Marketing Manager,51-200,2026-05-14,lead30@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0031,W04,Google Ads,Marketing Manager,1-10,2026-05-05,lead31@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0032,W02,Direct,Operations Manager,51-200,2026-03-03,lead32@example.com,Yes,1,40,0,0,56,0,0,0,0
+L0033,W01,Partner Referral,Marketing Manager,11-50,2026-02-04,lead33@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0034,W05,Direct,Operations Manager,11-50,2026-06-09,lead34@example.com,Yes,1,25,0,0,37,0,0,0,0
+L0035,W08,LinkedIn Ads,Marketing Manager,1-10,2026-08-29,lead35@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0036,W01,LinkedIn Ads,Marketing Manager,201-1000,2026-02-02,lead36@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0037,W07,LinkedIn Ads,Marketing Manager,1000+,2026-08-09,lead37@example.com,No,1,19,0,0,37,0,0,0,0
+L0038,W07,Organic Search,Sales Manager,1-10,2026-08-05,lead38@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0039,W03,Partner Referral,Marketing Manager,51-200,2026-04-12,lead39@example.com,Yes,1,53,0,0,55,0,0,0,0
+L0040,W06,Organic Search,Marketing Manager,201-1000,2026-06-25,lead40@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0041,W02,Google Ads,Analyst,11-50,2026-02-27,lead41@example.com,No,0,0,0,0,0,0,0,0,0
+L0042,W07,LinkedIn Ads,Sales Manager,201-1000,2026-08-08,lead42@example.com,Yes,0,-5,0,0,0,0,0,0,0
+L0043,W06,Partner Referral,Sales Manager,51-200,2026-06-30,lead43@example.com,No,1,21,0,0,34,0,0,0,0
+L0044,W03,LinkedIn Ads,Marketing Manager,1000+,2026-03-31,lead44@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0045,W01,Email Newsletter,Sales Manager,1000+,2026-02-02,lead45@example.com,Yes,1,53,1,1,95,1,0,0,0
+L0046,W08,Partner Referral,Sales Manager,1-10,2026-09-13,lead46@example.com,,1,52,0,0,55,0,0,0,0
+L0047,W04,Google Ads,Operations Manager,11-50,2026-04-26,lead47@example.com,Yes,1,12,0,0,31,0,0,0,0
+L0048,W08,Organic Search,Marketing Manager,51-200,2026-08-25,lead48@example.com,Yes,1,48,0,1,67,0,0,0,0
+L0049,W06,LinkedIn Ads,Student/Other,1-10,2026-06-24,lead49@example.com,No,0,0,0,1,15,0,0,0,0
+L0050,W07,Organic Search,,11-50,2026-07-25,lead50@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0051,W07,LinkedIn Ads,Marketing Manager,1000+,2026-07-26,lead51@example.com,No,0,0,0,0,0,0,0,0,0
+L0052,W02,Google Ads,Marketing Manager,1-10,2026-02-27,lead52@example.com,Yes,0,-5,0,0,0,0,0,0,0
+L0053,W03,linkedin ads,Marketing Manager,11-50,2026-04-13,lead53@example.com,Yes,1,53,0,0,55,0,0,0,0
+L0054,W04,LinkedIn Ads,Operations Manager,201-1000,2026-05-05,lead54@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0055,W04,LinkedIn Ads,Marketing Manager,11-50,2026-05-09,lead55@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0056,W01,Email newsletter ,Analyst,11-50,2026-02-10,lead56@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0057,W05,Google Ads,Analyst,1000+,2026-05-28,lead57@example.com,Yes,1,46,1,0,76,1,1,0,0
+L0058,W02,Email Newsletter,Analyst,11-50,2026-02-25,lead58@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0059,W06,Direct,Founder/CEO,1-10,2026-07-04,lead59@example.com,Yes,1,23,0,0,35,0,0,0,0
+L0060,W06,Organic Search,Student/Other,1-10,2026-06-29,lead60@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0061,W08,Organic Search,Marketing Manager,1000+,2026-09-12,lead61@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0062,W06,LinkedIn Ads,Sales Manager,11-50,2026-07-10,lead62@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0063,W03,Google Ads,Sales Manager,51-200,2026-03-27,lead63@example.com,Yes,1,52,0,0,55,0,0,0,0
+L0064,W08,Email Newsletter,Student/Other,1-10,2026-09-05,lead64@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0065,W04,Organic Search,Operations Manager,11-50,2026-05-03,lead65@example.com,Yes,1,34,0,0,50,0,0,0,0
+L0066,W03,Partner Referral,Analyst,1000+,2026-04-05,lead66@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0067,W08,Organic Search,Marketing Manager,51-200,2026-09-10,lead67@example.com,Yes,1,30,0,0,40,0,0,0,0
+L0068,W03,Google Ads,Student/Other,1000+,2026-03-28,lead68@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0069,W01,LinkedIn Ads,Founder/CEO,11-50,2026-01-30,lead69@example.com,No,0,0,0,0,0,0,0,0,0
+L0070,W04,Organic Search,Founder/CEO,51-200,2026-04-30,lead70@example.com,Yes,1,25,0,0,42,0,0,0,0
+L0071,W07,Email Newsletter,Student/Other,201-1000,2026-08-07,lead71@example.com,No,1,31,0,0,48,0,0,0,0
+L0072,W02,Organic Search,Sales Manager,11-50,2026-03-01,lead72@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0073,W04,LinkedIn Ads,Sales Manager,11-50,2026-04-24,lead73@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0074,W02,LinkedIn Ads,Operations Manager,201-1000,2026-03-01,lead74@example.com,Yes,1,24,0,0,41,0,0,0,0
+L0075,W06,Email Newsletter,Marketing Manager,11-50,2026-07-04,lead75@example.com,Yes,1,57,0,0,58,0,0,0,0
+L0076,W04,Email Newsletter,Sales Manager,51-200,2026-05-09,lead76@example.com,Yes,1,18,0,0,36,0,0,0,0
+L0077,W03,Email Newsletter,Marketing Manager,1000+,2026-04-04,lead77@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0078,W02,Organic Search,Marketing Manager,1-10,2026-03-07,lead78@example.com,Yes,0,-5,0,0,0,0,0,0,0
+L0079,W05,Organic Search,Analyst,11-50,2026-06-02,lead79@example.com,Yes,1,38,0,0,45,0,0,0,0
+L0080,W06,Email Newsletter,Operations Manager,1-10,2026-07-14,lead80@example.com,Yes,1,47,0,0,51,0,0,0,0
+L0081,W08,Email Newsletter,Sales Manager,11-50,2026-09-11,lead81@example.com,Yes,1,56,0,1,72,0,0,0,0
+L0082,W04,LinkedIn Ads,Sales Manager,11-50,2026-04-28,lead82@example.com,Yes,1,20,1,0,63,0,0,0,0
+L0083,W02,Organic Search,Founder/CEO,51-200,2026-03-07,lead83@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0084,W07,linkedin ads,Operations Manager,1-10,2026-08-05,lead84@example.com,Yes,1,-5,0,1,64,1,0,0,0
+L0085,W06,LinkedIn Ads,Student/Other,51-200,2026-07-03,lead85@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0086,W06,Email Newsletter,Student/Other,11-50,2026-07-05,lead86@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0087,W01,linkedin ads,Sales Manager,11-50,2026-01-30,lead87@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0088,W03,Email Newsletter,Sales Manager,11-50,2026-04-09,lead88@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0089,W07,Organic Search,Founder/CEO,51-200,2026-07-30,lead89@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0090,W07,Organic Search,Operations Manager,11-50,2026-08-10,lead90@example.com,Yes,1,41,0,0,56,0,0,0,0
+L0091,W04,Partner Referral,Founder/CEO,11-50,2026-05-07,lead91@example.com,Yes,1,41,1,0,81,1,1,0,0
+L0092,W07,Organic Search,Operations Manager,201-1000,2026-08-02,lead92@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0093,W07,Partner Referral,Operations Manager,51-200,2026-07-27,lead93@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0094,W04,Email Newsletter,Sales Manager,11-50,2026-05-10,lead94@example.com,Yes,1,29,0,0,46,0,0,0,0
+L0095,W08,linkedin ads,Sales Manager,1000+,2026-09-02,lead95@example.com,Yes,1,45,0,0,50,0,0,0,0
+L0096,W03,Organic Search,Sales Manager,11-50,2026-04-13,lead96@example.com,No,1,57,0,1,73,0,0,0,0
+L0097,W02,Email Newsletter,Marketing Manager,1-10,2026-03-13,lead97@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0098,W06,Organic Search,Marketing Manager,11-50,2026-06-28,lead98@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0099,W06,Email Newsletter,Operations Manager,1-10,2026-06-29,lead99@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0100,W02,Organic Search,Sales Manager,11-50,2026-03-07,lead100@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0101,W07,Partner Referral,Marketing Manager,51-200,2026-08-01,lead101@example.com,No,1,40,0,0,56,1,1,0,0
+L0102,W02,linkedin ads,Operations Manager,1-10,2026-03-07,lead102@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0103,W07,Google Ads,Analyst,201-1000,2026-08-09,lead103@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0104,W01,Organic Search,Sales Manager,1000+,05/02/2026,lead104@example.com,No,1,54,0,0,56,1,1,0,0
+L0105,W07,Organic Search,Analyst,51-200,2026-08-08,lead105@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0106,W07,Direct,Student/Other,51-200,2026-07-28,lead106@example.com,Yes,1,25,0,0,42,1,1,1,12300
+L0107,W07,Email Newsletter,Operations Manager,51-200,2026-08-06,lead107@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0108,W06,Direct,Operations Manager,1000+,2026-07-08,lead108@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0109,W04,Organic Search,Marketing Manager,11-50,2026-05-03,lead109@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0110,W06,LinkedIn Ads,Student/Other,1-10,2026-06-29,lead110@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0111,W03,LinkedIn Ads,Sales Manager,51-200,2026-04-09,lead111@example.com,No,1,32,0,1,56,0,0,0,0
+L0112,W07,Direct,Student/Other,51-200,2026-07-26,lead112@example.com,No,0,0,0,1,15,0,0,0,0
+L0113,W05,LinkedIn Ads,Operations Manager,1-10,2026-06-05,lead113@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0114,W04,Email newsletter ,Marketing Manager,51-200,2026-05-01,lead114@example.com,Yes,1,37,0,1,68,0,0,0,0
+L0115,W05,Email Newsletter,Marketing Manager,1-10,2026-05-25,lead115@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0116,W05,LinkedIn Ads,Operations Manager,1000+,2026-06-05,lead116@example.com,Yes,1,13,0,0,29,0,0,0,0
+L0117,W01,Email Newsletter,Operations Manager,11-50,2026-02-10,lead117@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0118,W02,Partner Referral,Marketing Manager,1-10,2026-02-27,lead118@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0119,W02,LinkedIn Ads,Analyst,1-10,2026-03-14,lead119@example.com,Yes,1,33,0,0,49,0,0,0,0
+L0120,W01,Direct,Analyst,11-50,2026-02-05,lead120@example.com,Yes,1,26,0,0,37,0,0,0,0
+L0121,W04,Google Ads,Founder/CEO,11-50,2026-04-24,lead121@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0122,W06,Email Newsletter,Founder/CEO,1-10,2026-07-06,lead122@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0123,W06,LinkedIn Ads,Marketing Manager,11-50,2026-06-30,lead123@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0124,W04,Organic Search,Analyst,1-10,2026-05-03,lead124@example.com,Yes,1,44,0,0,59,1,1,0,0
+L0125,W07,LinkedIn Ads,Sales Manager,11-50,2026-08-10,lead125@example.com,Yes,0,0,0,0,0,1,0,0,0
+L0126,W05,Email Newsletter,Analyst,11-50,2026-06-08,lead126@example.com,No,1,42,0,0,48,0,0,0,0
+L0127,W01,Google Ads,Sales Manager,11-50,2026-02-04,lead127@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0128,W07,Google Ads,Operations Manager,11-50,2026-08-12,lead128@example.com,No,0,0,0,0,0,0,0,0,0
+L0129,W05,Direct,Sales Manager,1-10,2026-06-06,lead129@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0130,W06,Email Newsletter,Marketing Manager,1-10,2026-07-06,lead130@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0131,W05,Partner Referral,Analyst,11-50,2026-05-28,lead131@example.com,No,0,0,0,0,0,0,0,0,0
+L0132,W05,Partner Referral,Founder/CEO,201-1000,2026-06-12,lead132@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0133,W01,Email Newsletter,Founder/CEO,1000+,2026-01-28,lead133@example.com,Yes,1,49,1,0,78,1,0,0,0
+L0134,W05,Organic Search,Student/Other,1000+,2026-06-06,lead134@example.com,,0,0,0,0,0,0,0,0,0
+L0135,W07,LinkedIn Ads,Student/Other,51-200,2026-08-01,lead135@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0136,W03,LinkedIn Ads,Analyst,51-200,2026-04-03,lead136@example.com,Yes,1,40,0,1,62,0,0,0,0
+L0137,W05,Organic Search,Marketing Manager,11-50,2026-06-08,lead137@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0138,W01,LinkedIn Ads,Operations Manager,201-1000,2026-01-26,lead138@example.com,,0,0,0,0,0,0,0,0,0
+L0139,W03,LinkedIn Ads,Analyst,201-1000,2026-04-10,lead139@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0140,W04,Direct,Sales Manager,201-1000,2026-05-14,lead140@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0141,W08,Google Ads,Marketing Manager,201-1000,2026-08-30,lead141@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0142,W02,Organic Search,Analyst,11-50,2026-03-01,lead142@example.com,No,0,0,0,0,0,0,0,0,0
+L0143,W03,Direct,Founder/CEO,201-1000,2026-03-27,lead143@example.com,Yes,1,25,1,0,62,1,1,0,0
+L0144,W04,Google Ads,Operations Manager,201-1000,2026-05-05,lead144@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0145,W08,LinkedIn Ads,Student/Other,11-50,2026-09-14,lead145@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0146,W07,Email Newsletter,Operations Manager,1000+,2026-08-14,lead146@example.com,Yes,1,39,0,0,55,0,0,0,0
+L0147,W01,Email Newsletter,Sales Manager,1-10,2026-02-05,lead147@example.com,Yes,1,21,0,1,49,0,0,0,0
+L0148,W02,LinkedIn Ads,Sales Manager,1000+,2026-03-09,lead148@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0149,W07,Direct,Sales Manager,201-1000,2026-07-26,lead149@example.com,Yes,1,26,0,1,58,0,0,0,0
+L0150,W01,Email Newsletter,Marketing Manager,1-10,2026-02-12,lead150@example.com,Yes,1,53,0,0,55,0,0,0,0
+L0151,W07,Email Newsletter,Analyst,51-200,2026-07-27,lead151@example.com,Yes,1,22,0,0,40,0,0,0,0
+L0152,W03,LinkedIn Ads,Analyst,1-10,2026-04-10,lead152@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0153,W08,LinkedIn Ads,Sales Manager,201-1000,2026-09-12,lead153@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0154,W03,Google Ads,Sales Manager,201-1000,2026-04-09,lead154@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0155,W04,LinkedIn Ads,Analyst,51-200,2026-05-11,lead155@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0156,W06,Email Newsletter,Marketing Manager,201-1000,2026-07-06,lead156@example.com,Yes,1,34,0,0,43,0,0,0,0
+L0157,W02,linkedin ads,Founder/CEO,1-10,2026-03-08,lead157@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0158,W05,Organic Search,Founder/CEO,11-50,2026-06-03,lead158@example.com,Yes,1,28,0,1,54,0,0,0,0
+L0159,W05,Email newsletter ,Operations Manager,11-50,2026-06-03,lead159@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0160,W07,Organic Search,Marketing Manager,1-10,2026-08-14,lead160@example.com,Yes,1,13,0,0,32,0,0,0,0
+L0161,W08,LinkedIn Ads,Operations Manager,11-50,2026-09-12,lead161@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0162,W06,Email Newsletter,Sales Manager,11-50,2026-07-11,lead162@example.com,Yes,1,47,0,0,51,1,1,0,0
+L0163,W04,Direct,Operations Manager,11-50,2026-05-10,lead163@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0164,W04,Organic Search,Marketing Manager,11-50,2026-05-13,lead164@example.com,Yes,1,31,0,0,48,0,0,0,0
+L0165,W04,Organic Search,Founder/CEO,201-1000,2026-05-08,lead165@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0166,W07,Partner Referral,Founder/CEO,11-50,2026-08-03,lead166@example.com,Yes,1,32,0,1,63,0,0,0,0
+L0167,W03,Direct,Marketing Manager,201-1000,2026-04-08,lead167@example.com,Yes,1,26,0,0,37,0,0,0,0
+L0168,W02,LinkedIn Ads,Marketing Manager,11-50,2026-03-08,lead168@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0169,W03,Email Newsletter,Marketing Manager,11-50,05/04/2026,lead169@example.com,Yes,1,47,1,0,76,0,0,0,0
+L0170,W01,Organic Search,Sales Manager,51-200,2026-02-03,lead170@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0171,W01,Email Newsletter,Marketing Manager,11-50,2026-02-08,lead171@example.com,,0,0,0,0,0,0,0,0,0
+L0172,W01,Direct,Student/Other,11-50,2026-02-10,lead172@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0173,W07,Organic Search,Sales Manager,51-200,2026-08-06,lead173@example.com,No,0,0,0,0,0,0,0,0,0
+L0174,W06,Direct,Analyst,1-10,2026-07-14,lead174@example.com,Yes,1,49,0,0,53,1,1,0,0
+L0175,W06,Google Ads,Student/Other,11-50,2026-07-04,lead175@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0176,W04,Organic Search,Marketing Manager,51-200,2026-04-25,lead176@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0177,W06,Google Ads,,11-50,2026-07-06,lead177@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0178,W02,Organic Search,Analyst,201-1000,2026-03-12,lead178@example.com,No,0,0,0,1,15,0,0,0,0
+L0179,W08,Google Ads,Operations Manager,11-50,2026-08-31,lead179@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0180,W05,Email Newsletter,Sales Manager,1000+,2026-06-12,lead180@example.com,No,0,0,0,0,0,0,0,0,0
+L0181,W08,Organic Search,Founder/CEO,201-1000,2026-09-10,lead181@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0182,W02,Organic Search,Marketing Manager,1000+,2026-03-11,lead182@example.com,No,1,42,0,0,57,0,0,0,0
+L0183,W04,LinkedIn Ads,Founder/CEO,201-1000,2026-04-26,lead183@example.com,No,0,0,0,1,15,0,0,0,0
+L0184,W06,Email Newsletter,Student/Other,1-10,2026-06-24,lead184@example.com,Yes,1,24,0,0,36,0,0,0,0
+L0185,W04,Google Ads,Student/Other,51-200,2026-05-03,lead185@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0186,W04,Organic Search,Marketing Manager,1-10,2026-05-02,lead186@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0187,W02,LinkedIn Ads,Operations Manager,201-1000,01/03/2026,lead187@example.com,Yes,1,38,0,0,54,0,0,0,0
+L0188,W04,Email Newsletter,Sales Manager,51-200,2026-05-02,lead188@example.com,No,1,42,0,0,57,0,0,0,0
+L0189,W02,LinkedIn Ads,Student/Other,11-50,2026-03-03,lead189@example.com,Yes,1,33,0,0,49,0,0,0,0
+L0190,W03,LinkedIn Ads,,1000+,2026-03-25,lead190@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0191,W06,Google Ads,Student/Other,1-10,2026-06-29,lead191@example.com,Yes,1,34,0,0,43,0,0,0,0
+L0192,W06,Email newsletter ,Analyst,51-200,2026-07-13,lead192@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0193,W05,Email Newsletter,Marketing Manager,51-200,2026-06-06,lead193@example.com,No,0,0,0,1,15,0,0,0,0
+L0194,W03,Organic Search,Marketing Manager,1-10,2026-03-25,lead194@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0195,W08,LinkedIn Ads,Analyst,51-200,2026-09-06,lead195@example.com,Yes,1,18,0,0,32,0,0,0,0
+L0196,W01,Email Newsletter,Marketing Manager,201-1000,2026-02-10,lead196@example.com,No,1,53,0,0,55,1,1,1,31600
+L0197,W03,Partner Referral,Founder/CEO,1-10,2026-03-27,lead197@example.com,Yes,1,25,0,0,37,0,0,0,0
+L0198,W01,Organic Search,Student/Other,51-200,2026-02-01,lead198@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0199,W03,Google Ads,Operations Manager,11-50,2026-04-03,lead199@example.com,Yes,1,42,0,0,48,0,0,0,0
+L0200,W08,Organic Search,Sales Manager,51-200,2026-09-06,lead200@example.com,Yes,1,25,0,1,52,1,1,1,10000
+L0201,W03,Organic Search,Founder/CEO,1-10,2026-04-12,lead201@example.com,Yes,1,45,1,0,75,0,0,0,0
+L0202,W08,Direct,Marketing Manager,1000+,2026-09-06,lead202@example.com,No,0,0,0,1,15,0,0,0,0
+L0203,W04,Google Ads,Student/Other,201-1000,2026-05-05,lead203@example.com,Yes,1,27,0,0,44,0,0,0,0
+L0204,W06,Partner Referral,Sales Manager,1-10,2026-06-25,lead204@example.com,No,0,0,0,0,0,0,0,0,0
+L0205,W04,Google Ads,Marketing Manager,11-50,2026-05-08,lead205@example.com,No,0,0,0,0,0,0,0,0,0
+L0206,W03,Direct,Sales Manager,51-200,2026-04-11,lead206@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0207,W07,Google Ads,Student/Other,51-200,2026-08-06,lead207@example.com,Yes,1,35,0,0,51,0,0,0,0
+L0208,W08,Email newsletter ,Marketing Manager,11-50,2026-08-25,lead208@example.com,Yes,1,38,0,0,45,0,0,0,0
+L0209,W03,Partner Referral,Analyst,1-10,2026-04-04,lead209@example.com,Yes,1,33,0,0,42,0,0,0,0
+L0210,W07,Email Newsletter,Operations Manager,1-10,2026-08-07,lead210@example.com,Yes,1,25,0,0,42,0,0,0,0
+L0211,W03,Organic Search,Analyst,1000+,2026-03-31,lead211@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0212,W06,Partner Referral,Student/Other,11-50,2026-07-01,lead212@example.com,Yes,1,35,0,0,43,0,0,0,0
+L0213,W07,Google Ads,Analyst,201-1000,2026-08-08,lead213@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0214,W04,Google Ads,Student/Other,11-50,2026-04-24,lead214@example.com,Yes,1,28,0,0,45,0,0,0,0
+L0215,W06,Email Newsletter,Marketing Manager,1000+,2026-07-02,lead215@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0216,W03,Email newsletter ,Analyst,1-10,2026-04-13,lead216@example.com,Yes,1,36,0,0,44,0,0,0,0
+L0217,W01,Partner Referral,Founder/CEO,1-10,2026-02-06,lead217@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0218,W01,Email Newsletter,Founder/CEO,1000+,2026-01-26,lead218@example.com,Yes,1,37,0,0,45,1,0,0,0
+L0219,W04,LinkedIn Ads,Student/Other,1000+,2026-05-06,lead219@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0220,W08,LinkedIn Ads,Student/Other,11-50,2026-09-03,lead220@example.com,No,0,0,0,0,0,0,0,0,0
+L0221,W02,Email newsletter ,Operations Manager,11-50,2026-03-02,lead221@example.com,No,1,35,0,0,51,0,0,0,0
+L0222,W04,Organic Search,Founder/CEO,11-50,2026-04-30,lead222@example.com,Yes,1,17,0,0,35,0,0,0,0
+L0223,W06,Google Ads,Founder/CEO,11-50,2026-06-26,lead223@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0224,W02,Email Newsletter,Sales Manager,1-10,2026-03-11,lead224@example.com,Yes,1,13,0,0,32,0,0,0,0
+L0225,W06,Google Ads,,201-1000,2026-07-04,lead225@example.com,Yes,1,51,0,0,54,0,0,0,0
+L0226,W03,Email Newsletter,Sales Manager,11-50,2026-04-03,lead226@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0227,W07,Direct,Marketing Manager,51-200,2026-08-11,lead227@example.com,Yes,1,33,0,0,49,0,0,0,0
+L0228,W05,LinkedIn Ads,Marketing Manager,1-10,2026-05-31,lead228@example.com,No,1,39,1,0,71,0,0,0,0
+L0229,W05,Organic Search,Analyst,1-10,2026-06-12,lead229@example.com,No,0,0,0,0,0,0,0,0,0
+L0230,W02,Direct,Founder/CEO,51-200,2026-03-05,lead230@example.com,No,1,28,1,0,70,0,0,0,0
+L0231,W04,Google Ads,Student/Other,11-50,2026-05-08,lead231@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0232,W07,Direct,Operations Manager,51-200,2026-08-11,lead232@example.com,Yes,1,32,0,0,48,1,0,0,0
+L0233,W01,LinkedIn Ads,Marketing Manager,1-10,2026-01-28,lead233@example.com,No,0,0,0,0,0,0,0,0,0
+L0234,W07,Email Newsletter,Marketing Manager,1000+,2026-08-09,lead234@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0235,W04,LinkedIn Ads,Marketing Manager,51-200,2026-05-09,lead235@example.com,Yes,1,30,0,0,47,1,0,0,0
+L0236,W06,LinkedIn Ads,Student/Other,201-1000,2026-06-27,lead236@example.com,Yes,1,48,0,0,52,0,0,0,0
+L0237,W06,linkedin ads,Marketing Manager,1-10,2026-06-26,lead237@example.com,Yes,1,33,0,0,42,0,0,0,0
+L0238,W04,Partner Referral,Founder/CEO,11-50,2026-05-14,lead238@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0239,W03,Direct,Student/Other,11-50,2026-04-09,lead239@example.com,Yes,1,23,0,0,35,0,0,0,0
+L0240,W06,Google Ads,Student/Other,51-200,2026-06-30,lead240@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0241,W02,Partner Referral,Marketing Manager,11-50,2026-02-26,lead241@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0242,W05,Direct,Marketing Manager,1-10,2026-05-25,lead242@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0243,W01,Email newsletter ,Marketing Manager,11-50,2026-02-03,lead243@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0244,W06,Email Newsletter,Marketing Manager,11-50,2026-07-14,lead244@example.com,Yes,1,50,0,0,53,0,0,0,0
+L0245,W06,Organic Search,Marketing Manager,11-50,2026-06-26,lead245@example.com,No,0,0,0,0,0,0,0,0,0
+L0246,W01,Google Ads,Operations Manager,1-10,2026-02-11,lead246@example.com,Yes,1,46,0,0,51,0,0,0,0
+L0247,W07,LinkedIn Ads,Student/Other,11-50,2026-08-12,lead247@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0248,W04,Organic Search,Founder/CEO,51-200,2026-04-30,lead248@example.com,Yes,1,32,0,0,48,0,0,0,0
+L0249,W07,Partner Referral,Operations Manager,11-50,2026-08-02,lead249@example.com,Yes,1,33,0,0,49,0,0,0,0
+L0250,W01,LinkedIn Ads,Marketing Manager,11-50,2026-02-13,lead250@example.com,No,0,0,0,1,15,0,0,0,0
+L0251,W02,Email Newsletter,Analyst,51-200,2026-03-11,lead251@example.com,Yes,1,31,0,0,48,0,0,0,0
+L0252,W04,Google Ads,Operations Manager,201-1000,2026-05-02,lead252@example.com,Yes,1,14,0,1,47,0,0,0,0
+L0253,W02,Partner Referral,Analyst,11-50,2026-03-09,lead253@example.com,Yes,1,22,0,0,40,1,1,0,0
+L0254,W03,Email Newsletter,Student/Other,51-200,2026-03-31,lead254@example.com,Yes,1,33,0,0,42,0,0,0,0
+L0255,W06,Google Ads,Sales Manager,1000+,06/07/2026,lead255@example.com,No,0,0,0,0,0,0,0,0,0
+L0256,W02,Email Newsletter,Marketing Manager,51-200,2026-03-02,lead256@example.com,Yes,1,25,1,0,67,0,0,0,0
+L0257,W06,Google Ads,Marketing Manager,1000+,2026-07-05,lead257@example.com,No,1,23,1,1,75,0,0,0,0
+L0258,W01,Email Newsletter,Founder/CEO,201-1000,2026-02-07,lead258@example.com,No,1,34,0,0,43,1,1,1,30600
+L0259,W02,Organic Search,Student/Other,1-10,2026-03-07,lead259@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0260,W05,Email Newsletter,Sales Manager,11-50,2026-05-31,lead260@example.com,Yes,1,31,0,0,41,0,0,0,0
+L0261,W07,Email Newsletter,Analyst,51-200,2026-08-04,lead261@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0262,W02,Google Ads,Founder/CEO,1000+,2026-03-02,lead262@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0263,W03,LinkedIn Ads,Marketing Manager,11-50,2026-04-02,lead263@example.com,Yes,1,59,0,0,59,0,0,0,0
+L0264,W08,LinkedIn Ads,Sales Manager,1-10,2026-09-10,lead264@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0265,W08,Email Newsletter,Operations Manager,51-200,2026-08-26,lead265@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0266,W05,Partner Referral,Operations Manager,1-10,2026-06-03,lead266@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0267,W04,Direct,Founder/CEO,201-1000,2026-04-29,lead267@example.com,Yes,1,43,0,0,58,0,0,0,0
+L0268,W03,Google Ads,Marketing Manager,51-200,2026-03-27,lead268@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0269,W05,Email Newsletter,Operations Manager,51-200,2026-05-26,lead269@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0270,W05,Email Newsletter,Marketing Manager,201-1000,2026-05-31,lead270@example.com,No,0,0,0,0,0,0,0,0,0
+L0271,W03,LinkedIn Ads,Student/Other,51-200,2026-03-29,lead271@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0272,W01,Organic Search,Marketing Manager,51-200,2026-02-05,lead272@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0273,W02,Google Ads,Marketing Manager,201-1000,2026-02-27,lead273@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0274,W08,Partner Referral,Founder/CEO,201-1000,2026-09-08,lead274@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0275,W04,linkedin ads,Founder/CEO,201-1000,2026-04-30,lead275@example.com,Yes,1,22,0,1,55,0,0,0,0
+L0276,W04,Email Newsletter,Founder/CEO,1-10,2026-05-13,lead276@example.com,Yes,1,-5,0,0,54,1,0,0,0
+L0277,W04,linkedin ads,Founder/CEO,51-200,2026-04-25,lead277@example.com,No,0,0,0,0,0,0,0,0,0
+L0278,W07,Organic Search,Student/Other,11-50,2026-08-09,lead278@example.com,No,0,0,0,1,15,0,0,0,0
+L0279,W01,LinkedIn Ads,Founder/CEO,201-1000,2026-02-01,lead279@example.com,No,1,48,0,0,52,1,1,0,0
+L0280,W01,Email Newsletter,Founder/CEO,51-200,14/02/2026,lead280@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0281,W03,LinkedIn Ads,Sales Manager,11-50,2026-04-11,lead281@example.com,Yes,1,30,0,0,40,0,0,0,0
+L0282,W04,LinkedIn Ads,Marketing Manager,1-10,2026-04-24,lead282@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0283,W06,LinkedIn Ads,Operations Manager,11-50,2026-06-27,lead283@example.com,No,0,0,0,0,0,0,0,0,0
+L0284,W04,Email Newsletter,Marketing Manager,51-200,2026-05-10,lead284@example.com,Yes,1,28,0,0,45,0,0,0,0
+L0285,W04,Organic Search,Operations Manager,11-50,2026-05-12,lead285@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0286,W08,linkedin ads,Marketing Manager,1-10,2026-08-28,lead286@example.com,Yes,1,37,0,0,45,1,0,0,0
+L0287,W02,Email Newsletter,Student/Other,201-1000,2026-02-22,lead287@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0288,W05,Google Ads,Founder/CEO,201-1000,2026-06-11,lead288@example.com,Yes,1,50,0,0,53,0,0,0,0
+L0289,W05,Direct,Student/Other,1-10,2026-06-01,lead289@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0290,W04,Organic Search,Founder/CEO,11-50,2026-05-09,lead290@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0291,W07,Email Newsletter,Marketing Manager,1000+,2026-07-30,lead291@example.com,Yes,1,28,0,0,45,0,0,0,0
+L0292,W03,Google Ads,Analyst,51-200,2026-04-06,lead292@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0293,W08,Email Newsletter,Operations Manager,51-200,2026-09-12,lead293@example.com,No,1,36,0,0,44,0,0,0,0
+L0294,W03,Email Newsletter,Analyst,11-50,2026-04-08,lead294@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0295,W05,Google Ads,Sales Manager,11-50,2026-06-03,lead295@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0296,W05,Organic Search,Operations Manager,1-10,2026-05-29,lead296@example.com,Yes,1,54,0,0,56,0,0,0,0
+L0297,W07,Partner Referral,Analyst,51-200,2026-08-14,lead297@example.com,Yes,1,33,0,0,49,0,0,0,0
+L0298,W04,Organic Search,Operations Manager,1-10,24/04/2026,lead298@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0299,W03,Partner Referral,Sales Manager,1-10,2026-04-01,lead299@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0300,W01,Email Newsletter,Operations Manager,51-200,2026-01-27,lead300@example.com,No,0,0,0,0,0,0,0,0,0
+L0301,W03,Email newsletter ,Operations Manager,1000+,26/03/2026,lead301@example.com,Yes,1,39,0,0,46,1,0,0,0
+L0302,W07,Email Newsletter,Student/Other,201-1000,2026-08-11,lead302@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0303,W01,LinkedIn Ads,Sales Manager,11-50,2026-02-13,lead303@example.com,,0,0,0,1,15,0,0,0,0
+L0304,W08,Google Ads,Sales Manager,11-50,29/08/2026,lead304@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0305,W05,Email Newsletter,Analyst,11-50,2026-06-11,lead305@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0306,W02,Organic Search,Founder/CEO,11-50,2026-03-11,lead306@example.com,Yes,1,32,0,0,48,0,0,0,0
+L0307,W03,Direct,Analyst,51-200,2026-04-05,lead307@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0308,W05,Direct,Founder/CEO,11-50,2026-05-26,lead308@example.com,Yes,1,31,0,0,41,0,0,0,0
+L0309,W03,Email Newsletter,Marketing Manager,51-200,2026-03-29,lead309@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0310,W01,Organic Search,Analyst,201-1000,2026-02-04,lead310@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0311,W06,Google Ads,Marketing Manager,1000+,2026-07-10,lead311@example.com,No,0,0,0,0,0,0,0,0,0
+L0312,W06,Partner Referral,Marketing Manager,1-10,2026-07-07,lead312@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0313,W01,Direct,Operations Manager,11-50,2026-01-31,lead313@example.com,No,1,40,0,0,47,0,0,0,0
+L0314,W03,Google Ads,Analyst,1-10,2026-04-11,lead314@example.com,No,0,0,0,0,0,0,0,0,0
+L0315,W02,Direct,Student/Other,11-50,2026-03-03,lead315@example.com,No,1,22,0,0,40,0,0,0,0
+L0316,W06,LinkedIn Ads,Sales Manager,11-50,2026-07-14,lead316@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0317,W06,Organic Search,Marketing Manager,1-10,2026-07-08,lead317@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0318,W06,linkedin ads,Student/Other,201-1000,2026-07-09,lead318@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0319,W08,Email newsletter ,Marketing Manager,11-50,2026-08-31,lead319@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0320,W07,Google Ads,Marketing Manager,1000+,2026-07-26,lead320@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0321,W03,Organic Search,Sales Manager,1-10,2026-04-11,lead321@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0322,W01,Email Newsletter,Founder/CEO,1-10,2026-01-29,lead322@example.com,No,0,0,0,1,15,0,0,0,0
+L0323,W05,LinkedIn Ads,Student/Other,11-50,2026-06-01,lead323@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0324,W08,Google Ads,,1-10,2026-08-25,lead324@example.com,Yes,1,51,0,0,54,0,0,0,0
+L0325,W08,LinkedIn Ads,Operations Manager,11-50,2026-08-26,lead325@example.com,Yes,1,45,0,0,50,0,0,0,0
+L0326,W02,LinkedIn Ads,Marketing Manager,1000+,2026-03-12,lead326@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0327,W02,Email Newsletter,Sales Manager,11-50,2026-02-27,lead327@example.com,Yes,1,29,1,0,71,0,0,0,0
+L0328,W01,LinkedIn Ads,Founder/CEO,1-10,2026-02-02,lead328@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0329,W02,Email Newsletter,Marketing Manager,51-200,2026-03-12,lead329@example.com,,0,0,0,0,0,0,0,0,0
+L0330,W05,Organic Search,Sales Manager,11-50,2026-06-09,lead330@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0331,W05,Email Newsletter,Sales Manager,51-200,2026-05-26,lead331@example.com,Yes,1,35,0,0,43,0,0,0,0
+L0332,W03,LinkedIn Ads,Marketing Manager,11-50,2026-04-03,lead332@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0333,W03,LinkedIn Ads,Operations Manager,201-1000,2026-04-07,lead333@example.com,Yes,1,24,0,0,36,1,0,0,0
+L0334,W07,Email Newsletter,Operations Manager,1-10,2026-08-08,lead334@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0335,W04,LinkedIn Ads,Marketing Manager,11-50,2026-04-27,lead335@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0336,W07,Partner Referral,Founder/CEO,51-200,2026-08-09,lead336@example.com,Yes,1,25,0,0,42,0,0,0,0
+L0337,W08,LinkedIn Ads,Analyst,201-1000,2026-09-11,lead337@example.com,Yes,1,30,0,0,40,0,0,0,0
+L0338,W03,Email Newsletter,Analyst,11-50,2026-04-02,lead338@example.com,Yes,1,42,1,1,88,0,0,0,0
+L0339,W02,Email Newsletter,Analyst,51-200,2026-02-22,lead339@example.com,Yes,1,12,1,0,56,0,0,0,0
+L0340,W08,Email Newsletter,,1-10,2026-09-11,lead340@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0341,W06,LinkedIn Ads,Analyst,1-10,2026-07-09,lead341@example.com,No,1,39,0,0,46,1,0,0,0
+L0342,W03,LinkedIn Ads,Marketing Manager,1-10,2026-04-05,lead342@example.com,Yes,1,37,0,1,60,0,0,0,0
+L0343,W05,Google Ads,Sales Manager,51-200,2026-06-10,lead343@example.com,No,0,0,0,0,0,0,0,0,0
+L0344,W05,LinkedIn Ads,Marketing Manager,11-50,2026-06-01,lead344@example.com,Yes,1,45,0,0,50,0,0,0,0
+L0345,W08,Organic Search,Founder/CEO,51-200,2026-09-09,lead345@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0346,W03,Organic Search,Sales Manager,1-10,2026-04-12,lead346@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0347,W08,Email Newsletter,Marketing Manager,201-1000,2026-09-09,lead347@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0348,W08,Email Newsletter,,201-1000,2026-08-26,lead348@example.com,No,0,0,0,1,15,0,0,0,0
+L0349,W02,Direct,Sales Manager,1-10,2026-02-23,lead349@example.com,Yes,1,27,0,0,44,0,0,0,0
+L0350,W02,Direct,Sales Manager,1-10,2026-03-04,lead350@example.com,No,0,0,0,1,15,0,0,0,0
+L0351,W05,Email Newsletter,Marketing Manager,1-10,2026-06-06,lead351@example.com,No,1,24,0,0,36,0,0,0,0
+L0352,W01,Email Newsletter,Founder/CEO,201-1000,2026-01-28,lead352@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0353,W03,Email Newsletter,Sales Manager,11-50,2026-04-10,lead353@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0354,W04,Organic Search,Sales Manager,51-200,2026-05-01,lead354@example.com,Yes,1,29,0,0,46,0,0,0,0
+L0355,W08,Partner Referral,Marketing Manager,11-50,2026-08-31,lead355@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0356,W08,Email Newsletter,Analyst,201-1000,2026-08-31,lead356@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0357,W02,Email Newsletter,Student/Other,11-50,2026-03-10,lead357@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0358,W08,Google Ads,Founder/CEO,51-200,2026-08-30,lead358@example.com,No,0,0,0,1,15,1,1,0,0
+L0359,W01,LinkedIn Ads,Operations Manager,1000+,2026-02-02,lead359@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0360,W06,Email Newsletter,Analyst,1-10,2026-06-26,lead360@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0361,W07,Partner Referral,Student/Other,201-1000,2026-08-11,lead361@example.com,Yes,1,23,0,0,40,0,0,0,0
+L0362,W08,LinkedIn Ads,Operations Manager,1-10,2026-09-02,lead362@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0363,W02,LinkedIn Ads,Student/Other,11-50,2026-02-25,lead363@example.com,No,0,0,0,1,15,0,0,0,0
+L0364,W08,LinkedIn Ads,Student/Other,201-1000,2026-09-09,lead364@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0365,W01,Google Ads,Analyst,51-200,2026-01-30,lead365@example.com,No,0,0,0,0,0,0,0,0,0
+L0366,W05,LinkedIn Ads,Founder/CEO,51-200,2026-06-12,lead366@example.com,Yes,1,51,0,0,54,0,0,0,0
+L0367,W04,LinkedIn Ads,Marketing Manager,11-50,2026-04-29,lead367@example.com,No,0,0,0,0,0,0,0,0,0
+L0368,W03,LinkedIn Ads,Marketing Manager,11-50,2026-04-02,lead368@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0369,W01,linkedin ads,Founder/CEO,11-50,2026-02-10,lead369@example.com,No,1,40,0,1,62,0,0,0,0
+L0370,W07,Organic Search,Founder/CEO,51-200,2026-08-13,lead370@example.com,Yes,1,32,0,0,48,0,0,0,0
+L0371,W03,Email Newsletter,Sales Manager,11-50,2026-03-30,lead371@example.com,Yes,1,44,0,0,49,1,1,0,0
+L0372,W06,Organic Search,Operations Manager,11-50,2026-07-09,lead372@example.com,Yes,1,28,0,0,39,0,0,0,0
+L0373,W04,Organic Search,Operations Manager,11-50,2026-05-04,lead373@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0374,W03,Direct,Analyst,11-50,2026-04-13,lead374@example.com,Yes,1,35,0,0,43,0,0,0,0
+L0375,W08,LinkedIn Ads,Marketing Manager,11-50,2026-08-25,lead375@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0376,W01,Google Ads,Marketing Manager,1-10,2026-02-03,lead376@example.com,Yes,1,27,0,0,38,0,0,0,0
+L0377,W06,Organic Search,Analyst,201-1000,2026-06-25,lead377@example.com,No,0,0,0,0,0,0,0,0,0
+L0378,W06,LinkedIn Ads,Analyst,51-200,2026-07-11,lead378@example.com,Yes,1,48,0,1,67,0,0,0,0
+L0379,W04,Direct,Student/Other,1-10,2026-05-10,lead379@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0380,W03,Google Ads,Analyst,51-200,2026-04-02,lead380@example.com,Yes,1,48,0,0,52,0,0,0,0
+L0381,W01,Email Newsletter,Student/Other,201-1000,2026-02-02,lead381@example.com,Yes,1,27,1,0,63,0,0,0,0
+L0382,W08,Google Ads,Sales Manager,11-50,2026-08-29,lead382@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0383,W08,Email Newsletter,Sales Manager,1-10,2026-08-26,lead383@example.com,Yes,1,40,0,1,62,0,0,0,0
+L0384,W02,Organic Search,Sales Manager,1-10,2026-02-25,lead384@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0385,W01,Google Ads,Operations Manager,1-10,2026-02-12,lead385@example.com,No,0,0,0,1,15,0,0,0,0
+L0386,W01,Email Newsletter,,201-1000,2026-02-08,lead386@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0387,W01,Direct,Sales Manager,1000+,2026-01-26,lead387@example.com,Yes,1,36,0,0,44,0,0,0,0
+L0388,W07,Email Newsletter,Operations Manager,1-10,2026-08-03,lead388@example.com,Yes,1,32,1,0,73,0,0,0,0
+L0389,W08,Direct,Sales Manager,51-200,2026-08-27,lead389@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0390,W02,Email newsletter ,Marketing Manager,1-10,2026-03-03,lead390@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0391,W06,LinkedIn Ads,Marketing Manager,51-200,2026-07-13,lead391@example.com,Yes,1,54,0,0,56,0,0,0,0
+L0392,W02,Email Newsletter,Marketing Manager,201-1000,2026-03-05,lead392@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0393,W03,Email Newsletter,Student/Other,11-50,2026-03-28,lead393@example.com,Yes,1,45,0,1,65,0,0,0,0
+L0394,W05,LinkedIn Ads,Sales Manager,1-10,2026-06-01,lead394@example.com,Yes,0,-5,0,0,0,0,0,0,0
+L0395,W06,LinkedIn Ads,Analyst,51-200,2026-07-12,lead395@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0396,W07,Email Newsletter,Operations Manager,1000+,2026-08-10,lead396@example.com,No,1,28,0,0,45,0,0,0,0
+L0397,W01,LinkedIn Ads,Marketing Manager,11-50,2026-01-28,lead397@example.com,No,1,37,0,1,60,0,0,0,0
+L0398,W02,LinkedIn Ads,Marketing Manager,1-10,2026-02-22,lead398@example.com,No,0,0,0,0,0,0,0,0,0
+L0399,W03,Partner Referral,Analyst,1-10,2026-03-30,lead399@example.com,No,1,37,0,0,45,1,1,0,0
+L0400,W03,linkedin ads,Sales Manager,51-200,2026-04-12,lead400@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0401,W08,Partner Referral,Student/Other,51-200,2026-09-01,lead401@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0402,W07,Email Newsletter,Marketing Manager,201-1000,2026-07-28,lead402@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0403,W03,Google Ads,Operations Manager,201-1000,2026-04-01,lead403@example.com,Yes,1,-5,0,0,55,0,0,0,0
+L0404,W08,Organic Search,Analyst,201-1000,2026-09-02,lead404@example.com,Yes,1,21,0,1,49,1,1,0,0
+L0405,W04,LinkedIn Ads,Marketing Manager,201-1000,2026-05-05,lead405@example.com,No,0,0,0,0,0,0,0,0,0
+L0406,W05,LinkedIn Ads,Sales Manager,11-50,2026-06-09,lead406@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0407,W04,Partner Referral,Student/Other,51-200,2026-05-09,lead407@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0408,W02,LinkedIn Ads,Sales Manager,11-50,2026-02-27,lead408@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0409,W08,Organic Search,Sales Manager,11-50,2026-09-13,lead409@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0410,W01,Google Ads,Founder/CEO,1000+,2026-02-13,lead410@example.com,Yes,1,28,0,0,39,0,0,0,0
+L0411,W02,LinkedIn Ads,Sales Manager,51-200,2026-03-06,lead411@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0412,W02,LinkedIn Ads,Analyst,1000+,2026-02-26,lead412@example.com,Yes,1,26,0,1,58,0,0,0,0
+L0413,W03,Google Ads,Analyst,11-50,2026-04-01,lead413@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0414,W02,Organic Search,Sales Manager,51-200,2026-03-02,lead414@example.com,No,1,24,0,0,41,0,0,0,0
+L0415,W01,LinkedIn Ads,Analyst,11-50,2026-02-03,lead415@example.com,Yes,1,33,0,0,42,0,0,0,0
+L0416,W06,Google Ads,Marketing Manager,1-10,2026-07-12,lead416@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0417,W08,linkedin ads,Marketing Manager,11-50,2026-09-08,lead417@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0418,W01,Organic Search,Operations Manager,51-200,2026-02-13,lead418@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0419,W03,Organic Search,Student/Other,1-10,2026-03-30,lead419@example.com,Yes,1,36,0,0,44,0,0,0,0
+L0420,W05,Email Newsletter,Marketing Manager,1000+,2026-05-30,lead420@example.com,,1,43,0,0,49,0,0,0,0
+L0421,W08,LinkedIn Ads,Marketing Manager,1-10,2026-09-09,lead421@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0422,W06,Organic Search,Founder/CEO,1-10,2026-07-08,lead422@example.com,Yes,1,33,0,0,42,1,0,0,0
+L0423,W07,Email Newsletter,Analyst,201-1000,2026-08-08,lead423@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0424,W05,Partner Referral,Marketing Manager,1-10,2026-05-27,lead424@example.com,No,1,46,0,0,51,0,0,0,0
+L0425,W04,Direct,Sales Manager,1000+,2026-05-04,lead425@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0426,W02,LinkedIn Ads,Analyst,51-200,2026-02-26,lead426@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0427,W07,Organic Search,Sales Manager,1-10,2026-08-05,lead427@example.com,No,1,41,1,1,96,0,0,0,0
+L0428,W07,Email Newsletter,Marketing Manager,51-200,2026-07-31,lead428@example.com,Yes,1,33,0,0,49,1,1,1,11300
+L0429,W01,Google Ads,Marketing Manager,51-200,2026-02-03,lead429@example.com,Yes,1,23,0,0,35,0,0,0,0
+L0430,W06,Email Newsletter,,201-1000,2026-07-09,lead430@example.com,Yes,1,50,0,1,68,1,0,0,0
+L0431,W01,Organic Search,Founder/CEO,201-1000,2026-01-27,lead431@example.com,Yes,1,48,0,0,52,1,1,0,0
+L0432,W06,Organic Search,Analyst,51-200,30/06/2026,lead432@example.com,No,0,0,0,0,0,0,0,0,0
+L0433,W07,Email Newsletter,Operations Manager,51-200,2026-07-29,lead433@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0434,W02,Partner Referral,Operations Manager,11-50,2026-02-23,lead434@example.com,Yes,1,25,0,0,42,1,0,0,0
+L0435,W04,Partner Referral,Student/Other,51-200,2026-05-09,lead435@example.com,Yes,1,31,0,1,63,0,0,0,0
+L0436,W01,Organic Search,Sales Manager,1000+,2026-02-13,lead436@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0437,W05,Direct,Sales Manager,51-200,2026-06-02,lead437@example.com,No,0,0,0,0,0,0,0,0,0
+L0438,W08,Google Ads,Student/Other,51-200,2026-09-08,lead438@example.com,Yes,1,35,0,0,43,0,0,0,0
+L0439,W01,Email newsletter ,Marketing Manager,11-50,2026-02-05,lead439@example.com,Yes,1,41,1,1,87,1,0,0,0
+L0440,W04,Organic Search,Operations Manager,201-1000,2026-05-10,lead440@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0441,W08,LinkedIn Ads,Analyst,1000+,2026-09-06,lead441@example.com,Yes,1,52,0,0,55,0,0,0,0
+L0442,W03,Direct,Marketing Manager,1-10,2026-04-06,lead442@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0443,W02,Organic Search,Founder/CEO,11-50,2026-03-07,lead443@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0444,W04,Email Newsletter,Marketing Manager,51-200,2026-04-29,lead444@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0445,W05,LinkedIn Ads,Marketing Manager,11-50,2026-06-02,lead445@example.com,Yes,1,38,0,0,45,0,0,0,0
+L0446,W06,Google Ads,Founder/CEO,51-200,2026-07-05,lead446@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0447,W03,Email Newsletter,Sales Manager,1-10,2026-04-12,lead447@example.com,Yes,1,44,0,0,49,1,0,0,0
+L0448,W08,Email newsletter ,Analyst,11-50,2026-09-03,lead448@example.com,Yes,1,26,0,1,52,1,0,0,0
+L0449,W05,LinkedIn Ads,Student/Other,51-200,2026-06-11,lead449@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0450,W03,Google Ads,Analyst,51-200,2026-04-08,lead450@example.com,No,1,32,0,0,41,0,0,0,0
+L0451,W08,LinkedIn Ads,Sales Manager,51-200,2026-09-06,lead451@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0452,W08,LinkedIn Ads,Sales Manager,51-200,2026-09-12,lead452@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0453,W04,Google Ads,Sales Manager,51-200,2026-05-06,lead453@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0454,W01,Google Ads,Marketing Manager,201-1000,2026-02-09,lead454@example.com,Yes,0,0,0,0,0,1,0,0,0
+L0455,W05,LinkedIn Ads,Student/Other,51-200,2026-05-28,lead455@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0456,W05,Email Newsletter,Sales Manager,51-200,2026-05-27,lead456@example.com,Yes,1,44,0,0,49,0,0,0,0
+L0457,W02,Partner Referral,Marketing Manager,51-200,2026-03-14,lead457@example.com,Yes,1,24,0,1,56,0,0,0,0
+L0458,W06,Google Ads,Analyst,1-10,2026-07-02,lead458@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0459,W07,Email Newsletter,Sales Manager,11-50,2026-08-01,lead459@example.com,No,1,26,0,0,43,0,0,0,0
+L0460,W01,Organic Search,Marketing Manager,51-200,2026-02-07,lead460@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0461,W06,Partner Referral,Marketing Manager,201-1000,2026-07-05,lead461@example.com,Yes,1,36,0,0,44,0,0,0,0
+L0462,W02,linkedin ads,Operations Manager,51-200,2026-02-26,lead462@example.com,No,1,21,0,0,39,0,0,0,0
+L0463,W06,Direct,Analyst,1-10,07/07/2026,lead463@example.com,No,1,44,1,0,74,0,0,0,0
+L0464,W04,Organic Search,Marketing Manager,51-200,2026-05-13,lead464@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0465,W01,LinkedIn Ads,Student/Other,11-50,2026-02-07,lead465@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0466,W08,Google Ads,Analyst,51-200,2026-09-09,lead466@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0467,W02,Google Ads,Analyst,201-1000,2026-03-06,lead467@example.com,Yes,1,35,0,1,66,0,0,0,0
+L0468,W05,Direct,Marketing Manager,51-200,2026-06-10,lead468@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0469,W02,LinkedIn Ads,Marketing Manager,51-200,2026-03-11,lead469@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0470,W08,LinkedIn Ads,Analyst,11-50,2026-08-25,lead470@example.com,Yes,1,39,0,0,46,0,0,0,0
+L0471,W06,Partner Referral,Sales Manager,11-50,2026-07-12,lead471@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0472,W07,LinkedIn Ads,Operations Manager,201-1000,2026-07-31,lead472@example.com,Yes,1,39,0,0,55,1,1,0,0
+L0473,W04,Google Ads,Analyst,51-200,2026-04-29,lead473@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0474,W04,Email newsletter ,Marketing Manager,51-200,2026-05-02,lead474@example.com,Yes,1,16,0,0,34,0,0,0,0
+L0475,W06,Partner Referral,Analyst,11-50,2026-06-25,lead475@example.com,Yes,1,32,0,0,41,0,0,0,0
+L0476,W07,Google Ads,Student/Other,1-10,2026-08-14,lead476@example.com,No,0,0,0,0,0,0,0,0,0
+L0477,W07,Email Newsletter,Operations Manager,1-10,2026-08-08,lead477@example.com,Yes,1,38,0,0,54,1,1,1,2900
+L0478,W01,Email Newsletter,Founder/CEO,1-10,2026-02-11,lead478@example.com,Yes,1,50,0,0,53,0,0,0,0
+L0479,W06,Organic Search,Analyst,11-50,2026-07-02,lead479@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0480,W01,Organic Search,Founder/CEO,1000+,2026-02-01,lead480@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0481,W03,Email Newsletter,Analyst,51-200,2026-03-27,lead481@example.com,Yes,1,46,0,0,51,0,0,0,0
+L0482,W07,Organic Search,Analyst,11-50,2026-08-07,lead482@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0483,W03,Google Ads,Analyst,1-10,2026-04-10,lead483@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0484,W07,Email Newsletter,Sales Manager,11-50,26/07/2026,lead484@example.com,Yes,1,40,1,0,81,1,1,1,5700
+L0485,W04,LinkedIn Ads,Marketing Manager,201-1000,2026-04-30,lead485@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0486,W02,Email Newsletter,Marketing Manager,11-50,2026-02-26,lead486@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0487,W03,Email Newsletter,Founder/CEO,201-1000,2026-04-05,lead487@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0488,W05,LinkedIn Ads,Founder/CEO,201-1000,2026-06-05,lead488@example.com,No,1,41,0,0,47,0,0,0,0
+L0489,W07,LinkedIn Ads,Operations Manager,1-10,2026-08-06,lead489@example.com,Yes,1,33,0,0,49,0,0,0,0
+L0490,W05,Partner Referral,Sales Manager,51-200,2026-05-30,lead490@example.com,Yes,1,46,0,0,51,0,0,0,0
+L0491,W08,Email Newsletter,Analyst,1000+,2026-09-10,lead491@example.com,Yes,1,52,1,0,80,1,1,0,0
+L0492,W07,Google Ads,Student/Other,11-50,2026-07-25,lead492@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0493,W07,Email Newsletter,Marketing Manager,1-10,2026-08-11,lead493@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0494,W05,LinkedIn Ads,Analyst,1000+,2026-06-05,lead494@example.com,Yes,1,23,1,0,60,0,0,0,0
+L0495,W03,Direct,Operations Manager,201-1000,2026-04-08,lead495@example.com,Yes,1,39,0,0,46,0,0,0,0
+L0496,W04,Google Ads,Founder/CEO,51-200,2026-05-01,lead496@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0497,W01,Email Newsletter,Marketing Manager,51-200,2026-01-31,lead497@example.com,Yes,1,51,0,1,69,0,0,0,0
+L0498,W03,linkedin ads,Analyst,11-50,2026-03-26,lead498@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0499,W08,LinkedIn Ads,Student/Other,201-1000,2026-08-29,lead499@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0500,W04,Organic Search,,11-50,2026-05-09,lead500@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0501,W01,Email Newsletter,Student/Other,1-10,2026-02-10,lead501@example.com,No,1,52,0,0,55,0,0,0,0
+L0502,W06,Email Newsletter,Student/Other,51-200,2026-06-26,lead502@example.com,Yes,1,41,1,0,72,1,0,0,0
+L0503,W08,LinkedIn Ads,Sales Manager,1000+,2026-09-04,lead503@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0504,W07,Organic Search,Operations Manager,201-1000,2026-08-12,lead504@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0505,W03,Google Ads,Founder/CEO,11-50,2026-03-28,lead505@example.com,Yes,1,29,0,0,39,0,0,0,0
+L0506,W04,Partner Referral,Student/Other,1-10,2026-05-01,lead506@example.com,Yes,1,35,0,0,51,0,0,0,0
+L0507,W05,Organic Search,Marketing Manager,1000+,2026-06-14,lead507@example.com,Yes,1,38,0,0,45,0,0,0,0
+L0508,W02,LinkedIn Ads,Sales Manager,1000+,2026-02-26,lead508@example.com,Yes,1,9,0,0,28,0,0,0,0
+L0509,W03,Email Newsletter,Analyst,51-200,2026-04-02,lead509@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0510,W02,Email Newsletter,Sales Manager,51-200,2026-03-02,lead510@example.com,Yes,1,24,0,0,41,0,0,0,0
+L0511,W08,Direct,Analyst,11-50,2026-08-27,lead511@example.com,No,1,49,0,0,53,0,0,0,0
+L0512,W06,Google Ads,Sales Manager,11-50,2026-07-04,lead512@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0513,W07,Google Ads,Student/Other,1-10,2026-08-05,lead513@example.com,No,0,0,0,0,0,0,0,0,0
+L0514,W07,Google Ads,Student/Other,1-10,2026-08-02,lead514@example.com,Yes,1,22,0,0,40,0,0,0,0
+L0515,W08,Google Ads,Sales Manager,11-50,2026-09-10,lead515@example.com,No,1,39,0,1,61,0,0,0,0
+L0516,W01,Google Ads,Analyst,201-1000,2026-02-11,lead516@example.com,No,0,0,0,0,0,0,0,0,0
+L0517,W08,LinkedIn Ads,Sales Manager,1-10,2026-08-28,lead517@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0518,W01,linkedin ads,Operations Manager,11-50,2026-02-10,lead518@example.com,Yes,1,43,0,0,49,1,0,0,0
+L0519,W04,Email Newsletter,Operations Manager,51-200,2026-05-04,lead519@example.com,No,0,0,0,0,0,0,0,0,0
+L0520,W05,Organic Search,Analyst,11-50,2026-06-09,lead520@example.com,Yes,1,37,0,0,45,1,0,0,0
+L0521,W03,LinkedIn Ads,Marketing Manager,1-10,2026-04-10,lead521@example.com,Yes,1,44,1,0,74,0,0,0,0
+L0522,W02,Direct,Marketing Manager,51-200,2026-03-02,lead522@example.com,Yes,1,31,1,0,73,0,0,0,0
+L0523,W02,Organic Search,Operations Manager,11-50,2026-02-26,lead523@example.com,No,0,0,0,0,0,0,0,0,0
+L0524,W07,Organic Search,Operations Manager,51-200,05/08/2026,lead524@example.com,,0,0,0,0,0,0,0,0,0
+L0525,W03,LinkedIn Ads,Founder/CEO,1000+,2026-04-12,lead525@example.com,Yes,0,0,0,0,0,1,1,1,39400
+L0526,W03,Email Newsletter,Marketing Manager,1-10,2026-04-09,lead526@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0527,W08,LinkedIn Ads,Sales Manager,1000+,2026-09-11,lead527@example.com,No,0,0,0,0,0,0,0,0,0
+L0528,W02,Google Ads,Analyst,1000+,2026-02-24,lead528@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0529,W08,Organic Search,Marketing Manager,201-1000,2026-09-08,lead529@example.com,Yes,1,34,0,1,58,0,0,0,0
+L0530,W08,Partner Referral,Sales Manager,51-200,07/09/2026,lead530@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0531,W05,linkedin ads,Student/Other,51-200,2026-06-13,lead531@example.com,No,0,0,0,1,15,0,0,0,0
+L0532,W02,Email Newsletter,Marketing Manager,51-200,2026-03-05,lead532@example.com,No,1,36,0,0,52,0,0,0,0
+L0533,W02,Email Newsletter,Analyst,51-200,2026-02-23,lead533@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0534,W03,Direct,Sales Manager,1-10,2026-04-06,lead534@example.com,Yes,1,50,0,1,68,0,0,0,0
+L0535,W05,Direct,Analyst,1000+,2026-06-01,lead535@example.com,Yes,1,28,0,0,39,1,0,0,0
+L0536,W02,LinkedIn Ads,Analyst,51-200,2026-03-11,lead536@example.com,No,1,23,0,0,40,1,1,1,10400
+L0537,W04,Google Ads,Student/Other,201-1000,2026-05-11,lead537@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0538,W01,LinkedIn Ads,Marketing Manager,11-50,2026-01-30,lead538@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0539,W05,Google Ads,Founder/CEO,1-10,2026-06-13,lead539@example.com,Yes,1,48,0,0,52,0,0,0,0
+L0540,W01,LinkedIn Ads,Analyst,51-200,2026-02-05,lead540@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0541,W06,Email Newsletter,Marketing Manager,51-200,2026-07-08,lead541@example.com,Yes,1,39,0,0,46,0,0,0,0
+L0542,W01,Direct,Marketing Manager,11-50,2026-02-14,lead542@example.com,Yes,1,49,1,0,78,0,0,0,0
+L0543,W02,LinkedIn Ads,Marketing Manager,11-50,2026-03-03,lead543@example.com,No,0,0,0,0,0,0,0,0,0
+L0544,W02,Email Newsletter,Student/Other,11-50,2026-02-22,lead544@example.com,Yes,1,38,0,0,54,0,0,0,0
+L0545,W07,Email Newsletter,Operations Manager,51-200,2026-08-13,lead545@example.com,Yes,1,22,0,0,40,0,0,0,0
+L0546,W01,Email Newsletter,Operations Manager,11-50,2026-01-28,lead546@example.com,Yes,1,38,0,0,45,0,0,0,0
+L0547,W04,Partner Referral,Analyst,1000+,2026-05-03,lead547@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0548,W05,Google Ads,Founder/CEO,1-10,2026-05-30,lead548@example.com,No,1,36,0,0,44,0,0,0,0
+L0549,W05,Google Ads,Founder/CEO,11-50,2026-06-12,lead549@example.com,Yes,0,0,0,0,0,1,1,0,0
+L0550,W06,Email Newsletter,Founder/CEO,11-50,2026-06-26,lead550@example.com,Yes,1,51,1,0,79,1,0,0,0
+L0551,W07,Organic Search,Operations Manager,51-200,2026-08-14,lead551@example.com,Yes,1,37,0,0,53,0,0,0,0
+L0552,W04,Email Newsletter,,11-50,2026-04-25,lead552@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0553,W07,Email Newsletter,Student/Other,51-200,2026-08-01,lead553@example.com,Yes,1,37,0,0,53,0,0,0,0
+L0554,W03,LinkedIn Ads,Analyst,1000+,2026-04-07,lead554@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0555,W08,linkedin ads,Sales Manager,11-50,2026-09-14,lead555@example.com,Yes,1,47,0,0,51,0,0,0,0
+L0556,W05,Google Ads,Operations Manager,51-200,2026-06-02,lead556@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0557,W06,Direct,Marketing Manager,1-10,2026-07-13,lead557@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0558,W08,Organic Search,Student/Other,11-50,2026-09-02,lead558@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0559,W07,Organic Search,Student/Other,11-50,2026-07-29,lead559@example.com,No,1,37,0,0,53,0,0,0,0
+L0560,W07,Organic Search,Student/Other,1-10,2026-08-09,lead560@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0561,W05,Organic Search,Sales Manager,51-200,2026-06-09,lead561@example.com,No,0,0,0,0,0,0,0,0,0
+L0562,W01,Email Newsletter,Marketing Manager,51-200,10/02/2026,lead562@example.com,Yes,1,28,0,0,39,0,0,0,0
+L0563,W04,LinkedIn Ads,Marketing Manager,51-200,2026-05-10,lead563@example.com,Yes,1,28,0,1,60,0,0,0,0
+L0564,W02,LinkedIn Ads,Marketing Manager,51-200,2026-03-12,lead564@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0565,W08,Google Ads,Marketing Manager,51-200,2026-09-09,lead565@example.com,Yes,1,25,0,0,37,0,0,0,0
+L0566,W02,Organic Search,Marketing Manager,11-50,2026-03-01,lead566@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0567,W02,Google Ads,Student/Other,1-10,2026-03-08,lead567@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0568,W02,linkedin ads,Marketing Manager,1-10,2026-02-26,lead568@example.com,Yes,1,35,0,0,51,0,0,0,0
+L0569,W06,Organic Search,Marketing Manager,51-200,2026-06-27,lead569@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0570,W05,LinkedIn Ads,,1000+,2026-05-30,lead570@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0571,W08,Email Newsletter,,1-10,2026-09-03,lead571@example.com,No,1,51,0,0,54,0,0,0,0
+L0572,W04,LinkedIn Ads,Analyst,51-200,2026-05-08,lead572@example.com,No,0,0,0,0,0,0,0,0,0
+L0573,W03,LinkedIn Ads,Operations Manager,201-1000,2026-03-26,lead573@example.com,Yes,1,39,0,0,46,0,0,0,0
+L0574,W01,Google Ads,,201-1000,2026-02-10,lead574@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0575,W01,Email Newsletter,Operations Manager,51-200,2026-02-05,lead575@example.com,,0,0,0,0,0,0,0,0,0
+L0576,W03,Organic Search,Founder/CEO,51-200,2026-04-05,lead576@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0577,W08,Email Newsletter,Operations Manager,51-200,2026-08-30,lead577@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0578,W05,Email Newsletter,Founder/CEO,201-1000,2026-06-03,lead578@example.com,Yes,1,54,1,0,81,0,0,0,0
+L0579,W08,Organic Search,Sales Manager,1-10,2026-08-29,lead579@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0580,W01,LinkedIn Ads,Founder/CEO,1000+,2026-01-26,lead580@example.com,No,1,31,0,1,56,0,0,0,0
+L0581,W01,Google Ads,Marketing Manager,1-10,2026-02-06,lead581@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0582,W07,Direct,Analyst,201-1000,2026-07-27,lead582@example.com,No,0,0,0,0,0,0,0,0,0
+L0583,W01,Partner Referral,Sales Manager,1-10,2026-02-11,lead583@example.com,No,0,0,0,0,0,0,0,0,0
+L0584,W01,Email Newsletter,Marketing Manager,1-10,2026-01-26,lead584@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0585,W04,LinkedIn Ads,Marketing Manager,1-10,2026-05-11,lead585@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0586,W08,Google Ads,Analyst,11-50,2026-08-28,lead586@example.com,No,0,0,0,0,0,0,0,0,0
+L0587,W06,Email Newsletter,Sales Manager,11-50,2026-07-06,lead587@example.com,No,1,51,0,0,54,0,0,0,0
+L0588,W01,LinkedIn Ads,Operations Manager,1-10,2026-01-25,lead588@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0589,W07,Email Newsletter,Analyst,11-50,2026-08-12,lead589@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0590,W07,Direct,Marketing Manager,11-50,2026-08-05,lead590@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0591,W07,Organic Search,Analyst,201-1000,2026-07-27,lead591@example.com,Yes,1,24,0,0,41,0,0,0,0
+L0592,W08,Direct,Sales Manager,201-1000,2026-09-14,lead592@example.com,Yes,1,58,0,0,59,0,0,0,0
+L0593,W02,Direct,Marketing Manager,51-200,2026-03-09,lead593@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0594,W08,LinkedIn Ads,Operations Manager,1-10,2026-09-13,lead594@example.com,Yes,1,39,0,0,46,0,0,0,0
+L0595,W03,Google Ads,Student/Other,11-50,2026-04-08,lead595@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0596,W07,Email Newsletter,Sales Manager,1000+,2026-08-06,lead596@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0597,W05,Organic Search,Operations Manager,1-10,2026-06-02,lead597@example.com,Yes,1,23,0,0,35,1,0,0,0
+L0598,W07,LinkedIn Ads,Sales Manager,11-50,2026-08-09,lead598@example.com,Yes,1,25,0,0,42,0,0,0,0
+L0599,W06,Google Ads,Operations Manager,1000+,2026-07-11,lead599@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0600,W06,Email Newsletter,Operations Manager,1000+,2026-07-11,lead600@example.com,Yes,1,37,1,0,70,0,0,0,0
+L0601,W05,LinkedIn Ads,,11-50,2026-05-26,lead601@example.com,,0,0,0,0,0,0,0,0,0
+L0602,W07,Email Newsletter,Operations Manager,51-200,2026-07-25,lead602@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0603,W06,LinkedIn Ads,Marketing Manager,11-50,2026-07-10,lead603@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0604,W02,LinkedIn Ads,Operations Manager,201-1000,2026-03-10,lead604@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0605,W07,Organic Search,Operations Manager,1-10,2026-08-13,lead605@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0606,W05,Email Newsletter,Operations Manager,1-10,2026-05-25,lead606@example.com,Yes,1,45,0,0,50,0,0,0,0
+L0607,W03,Google Ads,Marketing Manager,51-200,2026-03-31,lead607@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0608,W05,Email Newsletter,Founder/CEO,11-50,2026-05-30,lead608@example.com,Yes,1,27,0,0,38,0,0,0,0
+L0609,W08,Partner Referral,Sales Manager,51-200,2026-09-08,lead609@example.com,No,1,39,0,0,46,0,0,0,0
+L0610,W07,Email Newsletter,Marketing Manager,11-50,2026-08-01,lead610@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0611,W07,Partner Referral,Marketing Manager,201-1000,2026-08-13,lead611@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0612,W04,Organic Search,Founder/CEO,201-1000,2026-04-30,lead612@example.com,Yes,1,41,0,0,56,0,0,0,0
+L0613,W07,Organic Search,Analyst,11-50,2026-08-02,lead613@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0614,W04,Google Ads,Marketing Manager,201-1000,2026-05-08,lead614@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0615,W06,Email Newsletter,Analyst,11-50,2026-06-30,lead615@example.com,Yes,1,41,1,0,72,1,1,0,0
+L0616,W06,LinkedIn Ads,,11-50,2026-07-01,lead616@example.com,Yes,1,44,1,0,74,0,0,0,0
+L0617,W02,Partner Referral,Analyst,1-10,2026-03-05,lead617@example.com,Yes,1,33,0,1,64,1,1,0,0
+L0618,W03,Direct,Founder/CEO,201-1000,2026-04-11,lead618@example.com,,1,28,0,0,39,1,1,0,0
+L0619,W01,LinkedIn Ads,Founder/CEO,201-1000,2026-02-14,lead619@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0620,W02,Email Newsletter,Operations Manager,1000+,2026-02-23,lead620@example.com,No,1,20,0,0,38,0,0,0,0
+L0621,W04,Google Ads,Student/Other,201-1000,2026-05-09,lead621@example.com,Yes,1,34,0,0,50,0,0,0,0
+L0622,W04,Partner Referral,Founder/CEO,1000+,2026-05-08,lead622@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0623,W02,Google Ads,Founder/CEO,11-50,2026-02-28,lead623@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0624,W04,Organic Search,Operations Manager,1000+,2026-05-09,lead624@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0625,W05,Partner Referral,Analyst,51-200,2026-06-07,lead625@example.com,Yes,1,50,1,0,78,0,0,0,0
+L0626,W02,Email Newsletter,Marketing Manager,11-50,2026-02-28,lead626@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0627,W03,Google Ads,Founder/CEO,51-200,2026-04-02,lead627@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0628,W03,Email Newsletter,Founder/CEO,11-50,2026-04-01,lead628@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0629,W05,Partner Referral,Student/Other,11-50,2026-06-14,lead629@example.com,No,1,49,0,0,53,0,0,0,0
+L0630,W03,Email Newsletter,Founder/CEO,11-50,2026-04-05,lead630@example.com,Yes,1,45,0,1,65,1,0,0,0
+L0631,W06,Email newsletter ,Founder/CEO,1-10,2026-07-05,lead631@example.com,Yes,1,37,0,0,45,0,0,0,0
+L0632,W03,Partner Referral,Student/Other,11-50,2026-04-01,lead632@example.com,Yes,1,33,0,1,57,0,0,0,0
+L0633,W04,Organic Search,Founder/CEO,201-1000,2026-05-11,lead633@example.com,Yes,1,32,0,0,48,1,1,0,0
+L0634,W04,Google Ads,Marketing Manager,51-200,2026-05-11,lead634@example.com,Yes,1,29,0,0,46,0,0,0,0
+L0635,W02,Email Newsletter,Marketing Manager,51-200,2026-02-26,lead635@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0636,W06,Organic Search,Marketing Manager,11-50,2026-06-30,lead636@example.com,Yes,1,52,1,0,80,0,0,0,0
+L0637,W02,Email Newsletter,Marketing Manager,11-50,2026-02-25,lead637@example.com,Yes,1,35,0,0,51,0,0,0,0
+L0638,W03,Email Newsletter,Founder/CEO,11-50,2026-04-09,lead638@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0639,W07,Email Newsletter,Analyst,201-1000,2026-07-25,lead639@example.com,Yes,1,11,0,0,30,0,0,0,0
+L0640,W08,LinkedIn Ads,Analyst,1-10,2026-09-09,lead640@example.com,Yes,1,48,0,0,52,0,0,0,0
+L0641,W06,LinkedIn Ads,Marketing Manager,51-200,2026-07-01,lead641@example.com,Yes,1,39,0,0,46,1,0,0,0
+L0642,W08,Partner Referral,Operations Manager,201-1000,2026-09-11,lead642@example.com,Yes,1,47,0,0,51,0,0,0,0
+L0643,W07,Partner Referral,Marketing Manager,51-200,2026-07-26,lead643@example.com,Yes,1,16,0,0,34,0,0,0,0
+L0644,W04,Partner Referral,Student/Other,201-1000,2026-05-08,lead644@example.com,Yes,1,25,0,0,42,0,0,0,0
+L0645,W07,LinkedIn Ads,Marketing Manager,11-50,2026-07-29,lead645@example.com,No,1,31,0,0,48,0,0,0,0
+L0646,W03,Email Newsletter,Operations Manager,201-1000,2026-04-08,lead646@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0647,W04,LinkedIn Ads,Sales Manager,51-200,2026-04-28,lead647@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0648,W05,Direct,Operations Manager,201-1000,2026-06-05,lead648@example.com,Yes,1,51,1,0,79,0,0,0,0
+L0649,W08,Google Ads,Sales Manager,51-200,2026-09-13,lead649@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0650,W07,Email Newsletter,Analyst,201-1000,2026-08-11,lead650@example.com,Yes,1,31,0,0,48,1,0,0,0
+L0651,W04,Partner Referral,Marketing Manager,1000+,2026-04-30,lead651@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0652,W06,linkedin ads,Student/Other,11-50,2026-07-10,lead652@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0653,W02,Email Newsletter,Founder/CEO,201-1000,2026-03-09,lead653@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0654,W07,LinkedIn Ads,Analyst,51-200,2026-08-03,lead654@example.com,Yes,1,34,0,0,50,0,0,0,0
+L0655,W05,Email Newsletter,Analyst,11-50,2026-06-09,lead655@example.com,Yes,1,45,0,0,50,0,0,0,0
+L0656,W05,Partner Referral,Student/Other,1000+,2026-06-12,lead656@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0657,W07,Google Ads,Marketing Manager,11-50,2026-08-01,lead657@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0658,W06,LinkedIn Ads,Sales Manager,51-200,2026-06-30,lead658@example.com,Yes,1,51,0,0,54,0,0,0,0
+L0659,W01,Organic Search,Sales Manager,1-10,2026-01-30,lead659@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0660,W03,Partner Referral,Sales Manager,11-50,2026-03-26,lead660@example.com,Yes,1,26,0,0,37,0,0,0,0
+L0661,W02,Google Ads,Operations Manager,201-1000,2026-03-12,lead661@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0662,W06,Organic Search,Student/Other,11-50,2026-07-06,lead662@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0663,W01,Email Newsletter,Student/Other,11-50,2026-02-10,lead663@example.com,Yes,1,26,0,1,52,0,0,0,0
+L0664,W02,Organic Search,Founder/CEO,11-50,2026-02-24,lead664@example.com,Yes,1,42,0,0,57,0,0,0,0
+L0665,W05,Email Newsletter,Operations Manager,11-50,03/06/2026,lead665@example.com,No,0,0,0,0,0,0,0,0,0
+L0666,W06,Google Ads,Analyst,201-1000,2026-07-12,lead666@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0667,W05,linkedin ads,Student/Other,201-1000,2026-05-31,lead667@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0668,W07,Email newsletter ,Marketing Manager,1-10,2026-08-14,lead668@example.com,Yes,1,36,0,0,52,0,0,0,0
+L0669,W08,LinkedIn Ads,Founder/CEO,51-200,2026-09-09,lead669@example.com,Yes,0,-5,0,1,15,0,0,0,0
+L0670,W02,Email Newsletter,Analyst,11-50,2026-02-27,lead670@example.com,Yes,1,29,0,1,61,0,0,0,0
+L0671,W08,Google Ads,Sales Manager,51-200,2026-09-04,lead671@example.com,Yes,1,52,0,0,55,0,0,0,0
+L0672,W05,Organic Search,Founder/CEO,11-50,2026-05-30,lead672@example.com,Yes,1,55,0,0,57,1,0,0,0
+L0673,W06,Email Newsletter,Student/Other,11-50,03/07/2026,lead673@example.com,Yes,1,48,0,0,52,0,0,0,0
+L0674,W01,Google Ads,Student/Other,11-50,2026-01-28,lead674@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0675,W05,Google Ads,Student/Other,51-200,2026-06-03,lead675@example.com,No,0,0,0,0,0,0,0,0,0
+L0676,W06,Email Newsletter,Analyst,51-200,2026-07-13,lead676@example.com,Yes,1,37,0,1,60,0,0,0,0
+L0677,W05,Organic Search,Sales Manager,11-50,2026-06-13,lead677@example.com,Yes,1,32,1,0,66,0,0,0,0
+L0678,W01,Organic Search,Sales Manager,201-1000,2026-01-29,lead678@example.com,No,1,27,1,1,78,0,0,0,0
+L0679,W05,Organic Search,,51-200,2026-06-14,lead679@example.com,Yes,1,37,0,0,45,1,0,0,0
+L0680,W08,Email Newsletter,Operations Manager,11-50,2026-09-07,lead680@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0681,W06,Email Newsletter,Founder/CEO,201-1000,2026-07-14,lead681@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0682,W02,Google Ads,Operations Manager,201-1000,2026-03-08,lead682@example.com,No,1,37,0,1,68,0,0,0,0
+L0683,W08,Google Ads,Sales Manager,1-10,2026-09-02,lead683@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0684,W08,Direct,Analyst,51-200,2026-09-11,lead684@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0685,W02,Google Ads,Sales Manager,11-50,2026-03-05,lead685@example.com,No,0,0,0,0,0,0,0,0,0
+L0686,W07,Partner Referral,Sales Manager,51-200,2026-07-25,lead686@example.com,Yes,1,44,0,1,74,0,0,0,0
+L0687,W04,Direct,Marketing Manager,11-50,2026-05-13,lead687@example.com,No,1,23,0,1,55,1,0,0,0
+L0688,W05,Direct,Marketing Manager,51-200,2026-06-13,lead688@example.com,No,1,50,0,0,53,0,0,0,0
+L0689,W04,Organic Search,Analyst,11-50,2026-05-09,lead689@example.com,No,0,0,0,1,15,0,0,0,0
+L0690,W07,Email Newsletter,Founder/CEO,51-200,2026-07-28,lead690@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0691,W08,Email Newsletter,Marketing Manager,1000+,2026-09-06,lead691@example.com,Yes,1,24,0,0,36,0,0,0,0
+L0692,W07,Organic Search,Analyst,11-50,2026-08-01,lead692@example.com,Yes,1,28,0,0,45,0,0,0,0
+L0693,W08,Email Newsletter,Operations Manager,201-1000,2026-09-14,lead693@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0694,W08,Email Newsletter,Marketing Manager,1000+,2026-08-30,lead694@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0695,W01,Organic Search,Sales Manager,201-1000,2026-02-13,lead695@example.com,No,1,40,0,0,47,0,0,0,0
+L0696,W03,Email Newsletter,Marketing Manager,1-10,2026-03-31,lead696@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0697,W06,linkedin ads,Operations Manager,201-1000,2026-07-11,lead697@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0698,W05,Direct,Sales Manager,1-10,2026-05-27,lead698@example.com,Yes,1,46,0,0,51,0,0,0,0
+L0699,W01,Google Ads,Marketing Manager,11-50,08/02/2026,lead699@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0700,W01,LinkedIn Ads,Marketing Manager,201-1000,2026-02-11,lead700@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0701,W05,LinkedIn Ads,Operations Manager,51-200,2026-06-07,lead701@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0702,W05,Email Newsletter,Marketing Manager,51-200,2026-06-14,lead702@example.com,Yes,1,51,0,0,54,0,0,0,0
+L0703,W02,Direct,Analyst,11-50,2026-03-11,lead703@example.com,Yes,1,34,0,0,50,0,0,0,0
+L0704,W02,Direct,Marketing Manager,201-1000,2026-03-02,lead704@example.com,Yes,1,33,0,0,49,1,1,1,30600
+L0705,W02,LinkedIn Ads,Operations Manager,51-200,2026-03-08,lead705@example.com,Yes,1,22,0,0,40,0,0,0,0
+L0706,W05,Direct,Founder/CEO,11-50,2026-06-07,lead706@example.com,Yes,1,42,1,0,73,0,0,0,0
+L0707,W01,LinkedIn Ads,Founder/CEO,201-1000,2026-01-29,lead707@example.com,Yes,1,24,0,0,36,0,0,0,0
+L0708,W05,Email Newsletter,Marketing Manager,11-50,2026-06-12,lead708@example.com,No,1,31,0,0,41,0,0,0,0
+L0709,W04,Google Ads,Analyst,1-10,2026-05-06,lead709@example.com,Yes,1,21,0,0,39,0,0,0,0
+L0710,W04,LinkedIn Ads,Student/Other,51-200,2026-05-11,lead710@example.com,Yes,1,16,1,0,59,0,0,0,0
+L0711,W06,LinkedIn Ads,Marketing Manager,1000+,2026-07-04,lead711@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0712,W05,Email Newsletter,Marketing Manager,11-50,2026-06-08,lead712@example.com,Yes,1,44,0,0,49,0,0,0,0
+L0713,W06,Organic Search,Student/Other,11-50,2026-07-14,lead713@example.com,No,0,0,0,0,0,0,0,0,0
+L0714,W07,Google Ads,Founder/CEO,1-10,2026-08-13,lead714@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0715,W08,Google Ads,Marketing Manager,201-1000,2026-08-28,lead715@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0716,W07,LinkedIn Ads,Marketing Manager,11-50,2026-08-13,lead716@example.com,Yes,1,21,0,0,39,0,0,0,0
+L0717,W05,LinkedIn Ads,Operations Manager,51-200,2026-05-29,lead717@example.com,Yes,1,49,0,0,53,0,0,0,0
+L0718,W04,Direct,Operations Manager,1000+,2026-04-25,lead718@example.com,Yes,1,40,0,0,56,0,0,0,0
+L0719,W02,Email Newsletter,Operations Manager,1-10,2026-03-05,lead719@example.com,Yes,1,28,0,0,45,1,0,0,0
+L0720,W05,Google Ads,Student/Other,51-200,2026-06-08,lead720@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0721,W02,Partner Referral,Founder/CEO,51-200,2026-02-26,lead721@example.com,Yes,1,30,0,0,47,0,0,0,0
+L0722,W08,LinkedIn Ads,Sales Manager,201-1000,2026-08-25,lead722@example.com,,0,0,0,1,15,0,0,0,0
+L0723,W07,Direct,Founder/CEO,11-50,2026-08-12,lead723@example.com,Yes,1,23,0,0,40,0,0,0,0
+L0724,W01,LinkedIn Ads,Sales Manager,11-50,2026-01-25,lead724@example.com,No,0,0,0,1,15,0,0,0,0
+L0725,W07,Email Newsletter,Marketing Manager,1-10,2026-07-26,lead725@example.com,Yes,1,38,0,1,69,1,1,0,0
+L0726,W01,Organic Search,Marketing Manager,51-200,2026-02-12,lead726@example.com,Yes,1,44,0,0,49,1,1,0,0
+L0727,W06,Organic Search,Sales Manager,201-1000,2026-07-13,lead727@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0728,W01,Partner Referral,,1-10,2026-01-30,lead728@example.com,No,1,34,0,0,43,0,0,0,0
+L0729,W04,Partner Referral,Marketing Manager,11-50,2026-05-13,lead729@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0730,W06,Google Ads,Founder/CEO,201-1000,2026-07-02,lead730@example.com,No,0,0,0,0,0,0,0,0,0
+L0731,W06,Google Ads,Operations Manager,1-10,2026-07-13,lead731@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0732,W04,Organic Search,Operations Manager,11-50,2026-04-30,lead732@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0733,W08,LinkedIn Ads,Analyst,51-200,2026-09-10,lead733@example.com,Yes,1,43,0,0,49,0,0,0,0
+L0734,W07,Partner Referral,,11-50,2026-08-12,lead734@example.com,Yes,1,22,0,0,40,0,0,0,0
+L0735,W02,Google Ads,,11-50,2026-03-13,lead735@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0736,W06,Email newsletter ,Marketing Manager,11-50,2026-07-11,lead736@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0737,W06,Email Newsletter,Founder/CEO,1-10,2026-07-03,lead737@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0738,W03,Email Newsletter,Operations Manager,51-200,2026-04-13,lead738@example.com,Yes,1,23,1,0,60,1,1,1,11100
+L0739,W06,LinkedIn Ads,Marketing Manager,51-200,2026-06-28,lead739@example.com,Yes,1,58,0,0,59,0,0,0,0
+L0740,W08,Partner Referral,Marketing Manager,51-200,2026-09-02,lead740@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0741,W07,Email Newsletter,Marketing Manager,1-10,2026-08-08,lead741@example.com,Yes,1,31,0,0,48,0,0,0,0
+L0742,W07,Direct,Founder/CEO,201-1000,2026-07-25,lead742@example.com,Yes,1,26,0,0,43,0,0,0,0
+L0743,W06,Direct,Sales Manager,1-10,2026-07-01,lead743@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0744,W03,linkedin ads,Marketing Manager,201-1000,2026-03-31,lead744@example.com,Yes,1,17,0,0,31,0,0,0,0
+L0745,W07,Email Newsletter,Analyst,11-50,2026-08-11,lead745@example.com,Yes,1,39,0,0,55,0,0,0,0
+L0746,W03,Email Newsletter,Student/Other,201-1000,2026-03-31,lead746@example.com,No,1,38,0,0,45,0,0,0,0
+L0747,W05,Partner Referral,Marketing Manager,11-50,2026-06-03,lead747@example.com,Yes,1,30,0,0,40,0,0,0,0
+L0748,W03,Direct,Student/Other,1-10,2026-03-25,lead748@example.com,Yes,1,45,0,0,50,0,0,0,0
+L0749,W03,Organic Search,Marketing Manager,11-50,2026-04-04,lead749@example.com,No,0,0,0,1,15,0,0,0,0
+L0750,W02,Google Ads,Student/Other,1-10,2026-02-28,lead750@example.com,Yes,1,23,1,0,65,0,0,0,0
+L0751,W08,LinkedIn Ads,Student/Other,11-50,2026-09-07,lead751@example.com,Yes,1,37,0,1,60,0,0,0,0
+L0752,W02,Google Ads,Marketing Manager,51-200,2026-03-14,lead752@example.com,No,0,0,0,0,0,0,0,0,0
+L0753,W01,Email newsletter ,Analyst,201-1000,2026-02-12,lead753@example.com,No,0,0,0,0,0,0,0,0,0
+L0754,W08,LinkedIn Ads,Student/Other,1-10,2026-08-27,lead754@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0755,W05,Organic Search,Student/Other,201-1000,2026-05-30,lead755@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0756,W04,LinkedIn Ads,Student/Other,201-1000,2026-05-07,lead756@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0757,W06,LinkedIn Ads,,201-1000,2026-06-30,lead757@example.com,No,0,0,0,0,0,0,0,0,0
+L0758,W04,LinkedIn Ads,Marketing Manager,51-200,2026-05-14,lead758@example.com,No,0,0,0,0,0,0,0,0,0
+L0759,W02,Email Newsletter,Analyst,51-200,14/03/2026,lead759@example.com,Yes,1,41,1,0,81,0,0,0,0
+L0760,W06,Direct,Operations Manager,51-200,2026-07-04,lead760@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0761,W02,LinkedIn Ads,Operations Manager,51-200,2026-03-01,lead761@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0762,W05,Partner Referral,Sales Manager,1000+,2026-05-26,lead762@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0763,W08,Direct,Operations Manager,1-10,2026-08-30,lead763@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0764,W08,LinkedIn Ads,Marketing Manager,11-50,2026-09-09,lead764@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0765,W03,LinkedIn Ads,Analyst,1-10,2026-03-28,lead765@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0766,W07,Google Ads,Marketing Manager,1000+,2026-08-04,lead766@example.com,Yes,1,28,0,0,45,0,0,0,0
+L0767,W05,Direct,Operations Manager,11-50,2026-05-28,lead767@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0768,W04,Organic Search,Analyst,51-200,2026-05-11,lead768@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0769,W02,Direct,Founder/CEO,201-1000,2026-03-14,lead769@example.com,Yes,1,22,0,0,40,0,0,0,0
+L0770,W04,LinkedIn Ads,Founder/CEO,1000+,2026-05-13,lead770@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0771,W06,Email Newsletter,Sales Manager,1-10,2026-06-24,lead771@example.com,No,0,0,0,0,0,0,0,0,0
+L0772,W08,Partner Referral,Student/Other,201-1000,2026-09-13,lead772@example.com,Yes,1,45,1,1,90,0,0,0,0
+L0773,W01,Email Newsletter,Analyst,201-1000,2026-01-26,lead773@example.com,Yes,1,20,0,0,33,0,0,0,0
+L0774,W06,Direct,Sales Manager,1-10,2026-06-29,lead774@example.com,Yes,1,48,1,0,77,0,0,0,0
+L0775,W07,Organic Search,Marketing Manager,201-1000,2026-08-11,lead775@example.com,Yes,1,25,0,0,42,0,0,0,0
+L0776,W08,Direct,Marketing Manager,11-50,2026-08-27,lead776@example.com,,1,42,0,0,48,0,0,0,0
+L0777,W04,Email Newsletter,Founder/CEO,51-200,2026-05-11,lead777@example.com,Yes,1,18,0,0,36,0,0,0,0
+L0778,W01,Email Newsletter,Student/Other,51-200,2026-02-11,lead778@example.com,Yes,1,21,0,0,34,0,0,0,0
+L0779,W03,LinkedIn Ads,Analyst,11-50,2026-04-02,lead779@example.com,Yes,1,40,0,0,47,0,0,0,0
+L0780,W07,LinkedIn Ads,Marketing Manager,1-10,2026-08-08,lead780@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0781,W08,Direct,Analyst,1-10,2026-09-08,lead781@example.com,Yes,1,20,0,0,33,0,0,0,0
+L0782,W06,LinkedIn Ads,Sales Manager,1-10,2026-07-10,lead782@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0783,W01,LinkedIn Ads,Analyst,51-200,2026-02-02,lead783@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0784,W01,LinkedIn Ads,Marketing Manager,11-50,2026-02-14,lead784@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0785,W04,LinkedIn Ads,Operations Manager,11-50,2026-05-09,lead785@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0786,W05,Direct,Student/Other,51-200,2026-06-03,lead786@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0787,W01,Email Newsletter,,51-200,2026-02-04,lead787@example.com,Yes,1,27,0,0,38,0,0,0,0
+L0788,W06,Google Ads,Operations Manager,51-200,2026-06-30,lead788@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0789,W05,LinkedIn Ads,Student/Other,1000+,2026-06-10,lead789@example.com,No,1,34,0,1,58,1,0,0,0
+L0790,W01,Partner Referral,Marketing Manager,11-50,2026-02-01,lead790@example.com,No,0,0,0,0,0,0,0,0,0
+L0791,W01,Email Newsletter,Marketing Manager,201-1000,2026-01-30,lead791@example.com,No,1,31,1,0,66,0,0,0,0
+L0792,W04,linkedin ads,,1-10,2026-05-06,lead792@example.com,Yes,1,-5,0,1,60,0,0,0,0
+L0793,W06,Google Ads,Sales Manager,51-200,2026-07-09,lead793@example.com,Yes,1,-5,0,1,68,0,0,0,0
+L0794,W07,Google Ads,Marketing Manager,1000+,2026-08-03,lead794@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0795,W04,Google Ads,Founder/CEO,201-1000,2026-05-02,lead795@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0796,W03,LinkedIn Ads,Analyst,51-200,2026-04-13,lead796@example.com,Yes,1,37,0,1,60,0,0,0,0
+L0797,W08,Email Newsletter,Sales Manager,51-200,2026-09-03,lead797@example.com,Yes,1,56,1,0,82,0,0,0,0
+L0798,W04,Partner Referral,Sales Manager,11-50,2026-05-11,lead798@example.com,Yes,1,17,0,0,35,0,0,0,0
+L0799,W03,Email Newsletter,Analyst,51-200,03/04/2026,lead799@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0800,W04,Partner Referral,Founder/CEO,201-1000,2026-04-25,lead800@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0109,W04,Organic Search,Marketing Manager,11-50,2026-05-03,lead109@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0449,W05,LinkedIn Ads,Student/Other,51-200,2026-06-11,lead449@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0138,W01,LinkedIn Ads,Operations Manager,201-1000,2026-01-26,lead138@example.com,,0,0,0,0,0,0,0,0,0
+L0082,W04,LinkedIn Ads,Sales Manager,11-50,2026-04-28,lead82@example.com,Yes,1,20,1,0,63,0,0,0,0
+L0145,W08,LinkedIn Ads,Student/Other,11-50,2026-09-14,lead145@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0339,W02,Email Newsletter,Analyst,51-200,2026-02-22,lead339@example.com,Yes,1,12,1,0,56,0,0,0,0
+L0382,W08,Google Ads,Sales Manager,11-50,2026-08-29,lead382@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0616,W06,LinkedIn Ads,,11-50,2026-07-01,lead616@example.com,Yes,1,44,1,0,74,0,0,0,0
+L0028,W07,Direct,Founder/CEO,11-50,2026-08-14,lead28@example.com,,0,0,0,0,0,0,0,0,0
+L0786,W05,Direct,Student/Other,51-200,2026-06-03,lead786@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0239,W03,Direct,Student/Other,11-50,2026-04-09,lead239@example.com,Yes,1,23,0,0,35,0,0,0,0
+L0476,W07,Google Ads,Student/Other,1-10,2026-08-14,lead476@example.com,No,0,0,0,0,0,0,0,0,0
+L0652,W06,linkedin ads,Student/Other,11-50,2026-07-10,lead652@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0289,W05,Direct,Student/Other,1-10,2026-06-01,lead289@example.com,Yes,0,0,0,1,15,0,0,0,0
+L0122,W06,Email Newsletter,Founder/CEO,1-10,2026-07-06,lead122@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0379,W04,Direct,Student/Other,1-10,2026-05-10,lead379@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0390,W02,Email newsletter ,Marketing Manager,1-10,2026-03-03,lead390@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0510,W02,Email Newsletter,Sales Manager,51-200,2026-03-02,lead510@example.com,Yes,1,24,0,0,41,0,0,0,0
+L0461,W06,Partner Referral,Marketing Manager,201-1000,2026-07-05,lead461@example.com,Yes,1,36,0,0,44,0,0,0,0
+L0052,W02,Google Ads,Marketing Manager,1-10,2026-02-27,lead52@example.com,Yes,0,-5,0,0,0,0,0,0,0
+L0638,W03,Email Newsletter,Founder/CEO,11-50,2026-04-09,lead638@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0292,W03,Google Ads,Analyst,51-200,2026-04-06,lead292@example.com,Yes,1,41,0,0,47,0,0,0,0
+L0217,W01,Partner Referral,Founder/CEO,1-10,2026-02-06,lead217@example.com,Yes,0,0,0,0,0,0,0,0,0
+L0645,W07,LinkedIn Ads,Marketing Manager,11-50,2026-07-29,lead645@example.com,No,1,31,0,0,48,0,0,0,0
+L0536,W02,LinkedIn Ads,Analyst,51-200,2026-03-11,lead536@example.com,No,1,23,0,0,40,1,1,1,10400

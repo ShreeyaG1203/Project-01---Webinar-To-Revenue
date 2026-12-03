@@ -1,0 +1,801 @@
+lead_id,webinar_id,registration_date,acquisition_source,job_role,company_size,marketing_consent,attended,minutes_watched,asked_question,replay_clicked,engagement_score,meeting_booked,opportunity_created,deal_won,deal_value
+L0001,W01,2026-02-07,Email Newsletter,Operations Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0002,W07,2026-07-25,Google Ads,Operations Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0003,W06,2026-07-14,Direct,Analyst,1000+,No,0,0,0,1,15,0,0,0,0
+L0004,W04,2026-05-04,LinkedIn Ads,Operations Manager,51-200,Yes,1,25,1,0,67,0,0,0,0
+L0005,W04,2026-05-02,Google Ads,Marketing Manager,1-10,No,0,0,0,0,0,0,0,0,0
+L0006,W07,2026-08-13,Google Ads,Marketing Manager,201-1000,Yes,1,13,0,0,32,0,0,0,0
+L0007,W01,2026-02-05,Email Newsletter,Operations Manager,11-50,Yes,1,51,0,0,54,0,0,0,0
+L0008,W06,2026-07-02,Direct,Founder/CEO,1-10,Yes,1,34,0,0,43,1,1,0,0
+L0009,W02,2026-03-02,LinkedIn Ads,Sales Manager,1-10,Yes,1,21,0,0,39,1,1,0,0
+L0010,W01,2026-02-12,Google Ads,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0011,W05,2026-06-09,Partner Referral,Analyst,1-10,Yes,1,38,0,0,45,0,0,0,0
+L0012,W08,2026-09-09,Partner Referral,Analyst,11-50,Yes,1,36,0,0,44,0,0,0,0
+L0013,W06,2026-07-01,LinkedIn Ads,Operations Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0014,W07,2026-08-08,Google Ads,Sales Manager,11-50,Yes,1,35,0,0,51,0,0,0,0
+L0015,W06,2026-07-02,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0016,W07,2026-07-30,Email Newsletter,Founder/CEO,51-200,Yes,1,32,0,0,48,0,0,0,0
+L0017,W05,2026-05-29,LinkedIn Ads,Sales Manager,11-50,Yes,1,53,0,0,55,0,0,0,0
+L0018,W02,2026-03-11,Direct,Operations Manager,1-10,Yes,1,31,0,0,48,0,0,0,0
+L0019,W07,2026-07-27,LinkedIn Ads,Operations Manager,51-200,Yes,1,37,0,0,53,0,0,0,0
+L0020,W04,2026-05-11,Google Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0021,W05,2026-06-14,Partner Referral,Marketing Manager,51-200,Yes,1,32,0,0,41,0,0,0,0
+L0022,W03,2026-04-14,LinkedIn Ads,Marketing Manager,1-10,Yes,1,51,1,0,79,1,0,0,0
+L0023,W02,2026-03-10,LinkedIn Ads,Student/Other,1-10,Yes,1,19,0,0,37,0,0,0,0
+L0024,W08,2026-08-27,LinkedIn Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0025,W07,2026-08-10,Organic Search,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0026,W06,2026-06-30,Direct,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0027,W04,2026-05-06,Email Newsletter,Founder/CEO,201-1000,Yes,0,0,0,0,0,1,0,0,0
+L0028,W07,2026-08-14,Direct,Founder/CEO,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0029,W05,2026-06-05,LinkedIn Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0030,W04,2026-05-14,Direct,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0031,W04,2026-05-05,Google Ads,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0032,W02,2026-03-03,Direct,Operations Manager,51-200,Yes,1,40,0,0,56,0,0,0,0
+L0033,W01,2026-02-04,Partner Referral,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0034,W05,2026-06-09,Direct,Operations Manager,11-50,Yes,1,25,0,0,37,0,0,0,0
+L0035,W08,2026-08-29,LinkedIn Ads,Marketing Manager,1-10,Yes,1,49,0,0,53,0,0,0,0
+L0036,W01,2026-02-02,LinkedIn Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0037,W07,2026-08-09,LinkedIn Ads,Marketing Manager,1000+,No,1,19,0,0,37,0,0,0,0
+L0038,W07,2026-08-05,Organic Search,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0039,W03,2026-04-12,Partner Referral,Marketing Manager,51-200,Yes,1,53,0,0,55,0,0,0,0
+L0040,W06,2026-06-25,Organic Search,Marketing Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0041,W02,2026-02-27,Google Ads,Analyst,11-50,No,0,0,0,0,0,0,0,0,0
+L0042,W07,2026-08-08,LinkedIn Ads,Sales Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0043,W06,2026-06-30,Partner Referral,Sales Manager,51-200,No,1,21,0,0,34,0,0,0,0
+L0044,W03,2026-03-31,LinkedIn Ads,Marketing Manager,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0045,W01,2026-02-02,Email Newsletter,Sales Manager,1000+,Yes,1,53,1,1,95,1,0,0,0
+L0046,W08,2026-09-13,Partner Referral,Sales Manager,1-10,Yes,1,52,0,0,55,0,0,0,0
+L0047,W04,2026-04-26,Google Ads,Operations Manager,11-50,Yes,1,12,0,0,31,0,0,0,0
+L0048,W08,2026-08-25,Organic Search,Marketing Manager,51-200,Yes,1,48,0,1,67,0,0,0,0
+L0049,W06,2026-06-24,LinkedIn Ads,Student/Other,1-10,No,0,0,0,1,15,0,0,0,0
+L0050,W07,2026-07-25,Organic Search,Student/Other,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0051,W07,2026-07-26,LinkedIn Ads,Marketing Manager,1000+,No,0,0,0,0,0,0,0,0,0
+L0052,W02,2026-02-27,Google Ads,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0053,W03,2026-04-13,Partner Referral,Marketing Manager,11-50,Yes,1,53,0,0,55,0,0,0,0
+L0054,W04,2026-05-05,LinkedIn Ads,Operations Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0055,W04,2026-05-09,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0056,W01,2026-02-10,LinkedIn Ads,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0057,W05,2026-05-28,Google Ads,Analyst,1000+,Yes,1,46,1,0,76,1,1,0,0
+L0058,W02,2026-02-25,Email Newsletter,Analyst,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0059,W06,2026-07-04,Direct,Founder/CEO,1-10,Yes,1,23,0,0,35,0,0,0,0
+L0060,W06,2026-06-29,Organic Search,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0061,W08,2026-09-12,Organic Search,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0062,W06,2026-07-10,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0063,W03,2026-03-27,Google Ads,Sales Manager,51-200,Yes,1,52,0,0,55,0,0,0,0
+L0064,W08,2026-09-05,Email Newsletter,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0065,W04,2026-05-03,Organic Search,Operations Manager,11-50,Yes,1,34,0,0,50,0,0,0,0
+L0066,W03,2026-04-05,Partner Referral,Analyst,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0067,W08,2026-09-10,Organic Search,Marketing Manager,51-200,Yes,1,30,0,0,40,0,0,0,0
+L0068,W03,2026-03-28,Google Ads,Student/Other,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0069,W01,2026-01-30,LinkedIn Ads,Founder/CEO,11-50,No,0,0,0,0,0,0,0,0,0
+L0070,W04,2026-04-30,Organic Search,Founder/CEO,51-200,Yes,1,25,0,0,42,0,0,0,0
+L0071,W07,2026-08-07,Email Newsletter,Student/Other,201-1000,No,1,31,0,0,48,0,0,0,0
+L0072,W02,2026-03-01,Organic Search,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0073,W04,2026-04-24,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0074,W02,2026-03-01,LinkedIn Ads,Operations Manager,201-1000,Yes,1,24,0,0,41,0,0,0,0
+L0075,W06,2026-07-04,Email Newsletter,Marketing Manager,11-50,Yes,1,57,0,0,58,0,0,0,0
+L0076,W04,2026-05-09,Email Newsletter,Sales Manager,51-200,Yes,1,18,0,0,36,0,0,0,0
+L0077,W03,2026-04-04,Email Newsletter,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0078,W02,2026-03-07,Organic Search,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0079,W05,2026-06-02,Organic Search,Analyst,11-50,Yes,1,38,0,0,45,0,0,0,0
+L0080,W06,2026-07-14,Email Newsletter,Operations Manager,1-10,Yes,1,47,0,0,51,0,0,0,0
+L0081,W08,2026-09-11,Email Newsletter,Sales Manager,11-50,Yes,1,56,0,1,72,0,0,0,0
+L0082,W04,2026-04-28,LinkedIn Ads,Sales Manager,11-50,Yes,1,20,1,0,63,0,0,0,0
+L0083,W02,2026-03-07,Organic Search,Founder/CEO,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0084,W07,2026-08-05,Email Newsletter,Operations Manager,1-10,Yes,1,33,0,1,64,1,0,0,0
+L0085,W06,2026-07-03,LinkedIn Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0086,W06,2026-07-05,Email Newsletter,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0087,W01,2026-01-30,Organic Search,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0088,W03,2026-04-09,Email Newsletter,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0089,W07,2026-07-30,Organic Search,Founder/CEO,51-200,Yes,1,36,0,0,52,0,0,0,0
+L0090,W07,2026-08-10,Organic Search,Operations Manager,11-50,Yes,1,41,0,0,56,0,0,0,0
+L0091,W04,2026-05-07,Partner Referral,Founder/CEO,11-50,Yes,1,41,1,0,81,1,1,0,0
+L0092,W07,2026-08-02,Organic Search,Operations Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0093,W07,2026-07-27,Partner Referral,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0094,W04,2026-05-10,Email Newsletter,Sales Manager,11-50,Yes,1,29,0,0,46,0,0,0,0
+L0095,W08,2026-09-02,Direct,Sales Manager,1000+,Yes,1,45,0,0,50,0,0,0,0
+L0096,W03,2026-04-13,Organic Search,Sales Manager,11-50,No,1,57,0,1,73,0,0,0,0
+L0097,W02,2026-03-13,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0098,W06,2026-06-28,Organic Search,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0099,W06,2026-06-29,Email Newsletter,Operations Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0100,W02,2026-03-07,Organic Search,Sales Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0101,W07,2026-08-01,Partner Referral,Marketing Manager,51-200,No,1,40,0,0,56,1,1,0,0
+L0102,W02,2026-03-07,Google Ads,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0103,W07,2026-08-09,Google Ads,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0104,W01,2026-02-05,Organic Search,Sales Manager,1000+,No,1,54,0,0,56,1,1,0,0
+L0105,W07,2026-08-08,Organic Search,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0106,W07,2026-07-28,Direct,Student/Other,51-200,Yes,1,25,0,0,42,1,1,1,12300
+L0107,W07,2026-08-06,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0108,W06,2026-07-08,Direct,Operations Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0109,W04,2026-05-03,Organic Search,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0110,W06,2026-06-29,LinkedIn Ads,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0111,W03,2026-04-09,LinkedIn Ads,Sales Manager,51-200,No,1,32,0,1,56,0,0,0,0
+L0112,W07,2026-07-26,Direct,Student/Other,51-200,No,0,0,0,1,15,0,0,0,0
+L0113,W05,2026-06-05,LinkedIn Ads,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0114,W04,2026-05-01,Email Newsletter,Marketing Manager,51-200,Yes,1,37,0,1,68,0,0,0,0
+L0115,W05,2026-05-25,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0116,W05,2026-06-05,LinkedIn Ads,Operations Manager,1000+,Yes,1,13,0,0,29,0,0,0,0
+L0117,W01,2026-02-10,Email Newsletter,Operations Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0118,W02,2026-02-27,Partner Referral,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0119,W02,2026-03-14,LinkedIn Ads,Analyst,1-10,Yes,1,33,0,0,49,0,0,0,0
+L0120,W01,2026-02-05,Direct,Analyst,11-50,Yes,1,26,0,0,37,0,0,0,0
+L0121,W04,2026-04-24,Google Ads,Founder/CEO,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0122,W06,2026-07-06,Email Newsletter,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0123,W06,2026-06-30,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0124,W04,2026-05-03,Organic Search,Analyst,1-10,Yes,1,44,0,0,59,1,1,0,0
+L0125,W07,2026-08-10,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,0,0,1,0,0,0
+L0126,W05,2026-06-08,Email Newsletter,Analyst,11-50,No,1,42,0,0,48,0,0,0,0
+L0127,W01,2026-02-04,Google Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0128,W07,2026-08-12,Google Ads,Operations Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0129,W05,2026-06-06,Direct,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0130,W06,2026-07-06,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0131,W05,2026-05-28,Partner Referral,Analyst,11-50,No,0,0,0,0,0,0,0,0,0
+L0132,W05,2026-06-12,Partner Referral,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0133,W01,2026-01-28,Email Newsletter,Founder/CEO,1000+,Yes,1,49,1,0,78,1,0,0,0
+L0134,W05,2026-06-06,Organic Search,Student/Other,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0135,W07,2026-08-01,LinkedIn Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0136,W03,2026-04-03,LinkedIn Ads,Analyst,51-200,Yes,1,40,0,1,62,0,0,0,0
+L0137,W05,2026-06-08,Organic Search,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0138,W01,2026-01-26,LinkedIn Ads,Operations Manager,201-1000,No,0,0,0,0,0,0,0,0,0
+L0139,W03,2026-04-10,LinkedIn Ads,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0140,W04,2026-05-14,Direct,Sales Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0141,W08,2026-08-30,Google Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0142,W02,2026-03-01,Organic Search,Analyst,11-50,No,0,0,0,0,0,0,0,0,0
+L0143,W03,2026-03-27,Direct,Founder/CEO,201-1000,Yes,1,25,1,0,62,1,1,0,0
+L0144,W04,2026-05-05,Google Ads,Operations Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0145,W08,2026-09-14,LinkedIn Ads,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0146,W07,2026-08-14,Email Newsletter,Operations Manager,1000+,Yes,1,39,0,0,55,0,0,0,0
+L0147,W01,2026-02-05,Email Newsletter,Sales Manager,1-10,Yes,1,21,0,1,49,0,0,0,0
+L0148,W02,2026-03-09,LinkedIn Ads,Sales Manager,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0149,W07,2026-07-26,Direct,Sales Manager,201-1000,Yes,1,26,0,1,58,0,0,0,0
+L0150,W01,2026-02-12,Email Newsletter,Marketing Manager,1-10,Yes,1,53,0,0,55,0,0,0,0
+L0151,W07,2026-07-27,Email Newsletter,Analyst,51-200,Yes,1,22,0,0,40,0,0,0,0
+L0152,W03,2026-04-10,LinkedIn Ads,Analyst,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0153,W08,2026-09-12,LinkedIn Ads,Sales Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0154,W03,2026-04-09,Google Ads,Sales Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0155,W04,2026-05-11,LinkedIn Ads,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0156,W06,2026-07-06,Email Newsletter,Marketing Manager,201-1000,Yes,1,34,0,0,43,0,0,0,0
+L0157,W02,2026-03-08,Email Newsletter,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0158,W05,2026-06-03,Organic Search,Founder/CEO,11-50,Yes,1,28,0,1,54,0,0,0,0
+L0159,W05,2026-06-03,Organic Search,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0160,W07,2026-08-14,Organic Search,Marketing Manager,1-10,Yes,1,13,0,0,32,0,0,0,0
+L0161,W08,2026-09-12,LinkedIn Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0162,W06,2026-07-11,Email Newsletter,Sales Manager,11-50,Yes,1,47,0,0,51,1,1,0,0
+L0163,W04,2026-05-10,Direct,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0164,W04,2026-05-13,Organic Search,Marketing Manager,11-50,Yes,1,31,0,0,48,0,0,0,0
+L0165,W04,2026-05-08,Organic Search,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0166,W07,2026-08-03,Partner Referral,Founder/CEO,11-50,Yes,1,32,0,1,63,0,0,0,0
+L0167,W03,2026-04-08,Direct,Marketing Manager,201-1000,Yes,1,26,0,0,37,0,0,0,0
+L0168,W02,2026-03-08,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0169,W03,2026-04-05,Email Newsletter,Marketing Manager,11-50,Yes,1,47,1,0,76,0,0,0,0
+L0170,W01,2026-02-03,Organic Search,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0171,W01,2026-02-08,Email Newsletter,Marketing Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0172,W01,2026-02-10,Direct,Student/Other,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0173,W07,2026-08-06,Organic Search,Sales Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0174,W06,2026-07-14,Direct,Analyst,1-10,Yes,1,49,0,0,53,1,1,0,0
+L0175,W06,2026-07-04,Google Ads,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0176,W04,2026-04-25,Organic Search,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0177,W06,2026-07-06,Google Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0178,W02,2026-03-12,Organic Search,Analyst,201-1000,No,0,0,0,1,15,0,0,0,0
+L0179,W08,2026-08-31,Google Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0180,W05,2026-06-12,Email Newsletter,Sales Manager,1000+,No,0,0,0,0,0,0,0,0,0
+L0181,W08,2026-09-10,Organic Search,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0182,W02,2026-03-11,Organic Search,Marketing Manager,1000+,No,1,42,0,0,57,0,0,0,0
+L0183,W04,2026-04-26,LinkedIn Ads,Founder/CEO,201-1000,No,0,0,0,1,15,0,0,0,0
+L0184,W06,2026-06-24,Email Newsletter,Student/Other,1-10,Yes,1,24,0,0,36,0,0,0,0
+L0185,W04,2026-05-03,Google Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0186,W04,2026-05-02,Organic Search,Marketing Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0187,W02,2026-03-01,LinkedIn Ads,Operations Manager,201-1000,Yes,1,38,0,0,54,0,0,0,0
+L0188,W04,2026-05-02,Email Newsletter,Sales Manager,51-200,No,1,42,0,0,57,0,0,0,0
+L0189,W02,2026-03-03,LinkedIn Ads,Student/Other,11-50,Yes,1,33,0,0,49,0,0,0,0
+L0190,W03,2026-03-25,LinkedIn Ads,Marketing Manager,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0191,W06,2026-06-29,Google Ads,Student/Other,1-10,Yes,1,34,0,0,43,0,0,0,0
+L0192,W06,2026-07-13,Email Newsletter,Analyst,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0193,W05,2026-06-06,Email Newsletter,Marketing Manager,51-200,No,0,0,0,1,15,0,0,0,0
+L0194,W03,2026-03-25,Organic Search,Marketing Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0195,W08,2026-09-06,LinkedIn Ads,Analyst,51-200,Yes,1,18,0,0,32,0,0,0,0
+L0196,W01,2026-02-10,Email Newsletter,Marketing Manager,201-1000,No,1,53,0,0,55,1,1,1,31600
+L0197,W03,2026-03-27,Partner Referral,Founder/CEO,1-10,Yes,1,25,0,0,37,0,0,0,0
+L0198,W01,2026-02-01,Organic Search,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0199,W03,2026-04-03,Google Ads,Operations Manager,11-50,Yes,1,42,0,0,48,0,0,0,0
+L0200,W08,2026-09-06,Organic Search,Sales Manager,51-200,Yes,1,25,0,1,52,1,1,1,10000
+L0201,W03,2026-04-12,Organic Search,Founder/CEO,1-10,Yes,1,45,1,0,75,0,0,0,0
+L0202,W08,2026-09-06,Direct,Marketing Manager,1000+,No,0,0,0,1,15,0,0,0,0
+L0203,W04,2026-05-05,Google Ads,Student/Other,201-1000,Yes,1,27,0,0,44,0,0,0,0
+L0204,W06,2026-06-25,Partner Referral,Sales Manager,1-10,No,0,0,0,0,0,0,0,0,0
+L0205,W04,2026-05-08,Google Ads,Marketing Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0206,W03,2026-04-11,Direct,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0207,W07,2026-08-06,Google Ads,Student/Other,51-200,Yes,1,35,0,0,51,0,0,0,0
+L0208,W08,2026-08-25,LinkedIn Ads,Marketing Manager,11-50,Yes,1,38,0,0,45,0,0,0,0
+L0209,W03,2026-04-04,Partner Referral,Analyst,1-10,Yes,1,33,0,0,42,0,0,0,0
+L0210,W07,2026-08-07,Email Newsletter,Operations Manager,1-10,Yes,1,25,0,0,42,0,0,0,0
+L0211,W03,2026-03-31,Organic Search,Analyst,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0212,W06,2026-07-01,Partner Referral,Student/Other,11-50,Yes,1,35,0,0,43,0,0,0,0
+L0213,W07,2026-08-08,Google Ads,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0214,W04,2026-04-24,Google Ads,Student/Other,11-50,Yes,1,28,0,0,45,0,0,0,0
+L0215,W06,2026-07-02,Email Newsletter,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0216,W03,2026-04-13,Partner Referral,Analyst,1-10,Yes,1,36,0,0,44,0,0,0,0
+L0217,W01,2026-02-06,Partner Referral,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0218,W01,2026-01-26,Email Newsletter,Founder/CEO,1000+,Yes,1,37,0,0,45,1,0,0,0
+L0219,W04,2026-05-06,LinkedIn Ads,Student/Other,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0220,W08,2026-09-03,LinkedIn Ads,Student/Other,11-50,No,0,0,0,0,0,0,0,0,0
+L0221,W02,2026-03-02,Direct,Operations Manager,11-50,No,1,35,0,0,51,0,0,0,0
+L0222,W04,2026-04-30,Organic Search,Founder/CEO,11-50,Yes,1,17,0,0,35,0,0,0,0
+L0223,W06,2026-06-26,Google Ads,Founder/CEO,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0224,W02,2026-03-11,Email Newsletter,Sales Manager,1-10,Yes,1,13,0,0,32,0,0,0,0
+L0225,W06,2026-07-04,Google Ads,Sales Manager,201-1000,Yes,1,51,0,0,54,0,0,0,0
+L0226,W03,2026-04-03,Email Newsletter,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0227,W07,2026-08-11,Direct,Marketing Manager,51-200,Yes,1,33,0,0,49,0,0,0,0
+L0228,W05,2026-05-31,LinkedIn Ads,Marketing Manager,1-10,No,1,39,1,0,71,0,0,0,0
+L0229,W05,2026-06-12,Organic Search,Analyst,1-10,No,0,0,0,0,0,0,0,0,0
+L0230,W02,2026-03-05,Direct,Founder/CEO,51-200,No,1,28,1,0,70,0,0,0,0
+L0231,W04,2026-05-08,Google Ads,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0232,W07,2026-08-11,Direct,Operations Manager,51-200,Yes,1,32,0,0,48,1,0,0,0
+L0233,W01,2026-01-28,LinkedIn Ads,Marketing Manager,1-10,No,0,0,0,0,0,0,0,0,0
+L0234,W07,2026-08-09,Email Newsletter,Marketing Manager,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0235,W04,2026-05-09,LinkedIn Ads,Marketing Manager,51-200,Yes,1,30,0,0,47,1,0,0,0
+L0236,W06,2026-06-27,LinkedIn Ads,Student/Other,201-1000,Yes,1,48,0,0,52,0,0,0,0
+L0237,W06,2026-06-26,Partner Referral,Marketing Manager,1-10,Yes,1,33,0,0,42,0,0,0,0
+L0238,W04,2026-05-14,Partner Referral,Founder/CEO,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0239,W03,2026-04-09,Direct,Student/Other,11-50,Yes,1,23,0,0,35,0,0,0,0
+L0240,W06,2026-06-30,Google Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0241,W02,2026-02-26,Partner Referral,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0242,W05,2026-05-25,Direct,Marketing Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0243,W01,2026-02-03,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0244,W06,2026-07-14,Email Newsletter,Marketing Manager,11-50,Yes,1,50,0,0,53,0,0,0,0
+L0245,W06,2026-06-26,Organic Search,Marketing Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0246,W01,2026-02-11,Google Ads,Operations Manager,1-10,Yes,1,46,0,0,51,0,0,0,0
+L0247,W07,2026-08-12,LinkedIn Ads,Student/Other,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0248,W04,2026-04-30,Organic Search,Founder/CEO,51-200,Yes,1,32,0,0,48,0,0,0,0
+L0249,W07,2026-08-02,Partner Referral,Operations Manager,11-50,Yes,1,33,0,0,49,0,0,0,0
+L0250,W01,2026-02-13,LinkedIn Ads,Marketing Manager,11-50,No,0,0,0,1,15,0,0,0,0
+L0251,W02,2026-03-11,Email Newsletter,Analyst,51-200,Yes,1,31,0,0,48,0,0,0,0
+L0252,W04,2026-05-02,Google Ads,Operations Manager,201-1000,Yes,1,14,0,1,47,0,0,0,0
+L0253,W02,2026-03-09,Partner Referral,Analyst,11-50,Yes,1,22,0,0,40,1,1,0,0
+L0254,W03,2026-03-31,Email Newsletter,Student/Other,51-200,Yes,1,33,0,0,42,0,0,0,0
+L0255,W06,2026-07-06,Google Ads,Sales Manager,1000+,No,0,0,0,0,0,0,0,0,0
+L0256,W02,2026-03-02,Email Newsletter,Marketing Manager,51-200,Yes,1,25,1,0,67,0,0,0,0
+L0257,W06,2026-07-05,Google Ads,Marketing Manager,1000+,No,1,23,1,1,75,0,0,0,0
+L0258,W01,2026-02-07,Email Newsletter,Founder/CEO,201-1000,No,1,34,0,0,43,1,1,1,30600
+L0259,W02,2026-03-07,Organic Search,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0260,W05,2026-05-31,Email Newsletter,Sales Manager,11-50,Yes,1,31,0,0,41,0,0,0,0
+L0261,W07,2026-08-04,Email Newsletter,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0262,W02,2026-03-02,Google Ads,Founder/CEO,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0263,W03,2026-04-02,LinkedIn Ads,Marketing Manager,11-50,Yes,1,59,0,0,59,0,0,0,0
+L0264,W08,2026-09-10,LinkedIn Ads,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0265,W08,2026-08-26,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0266,W05,2026-06-03,Partner Referral,Operations Manager,1-10,Yes,1,41,0,0,47,0,0,0,0
+L0267,W04,2026-04-29,Direct,Founder/CEO,201-1000,Yes,1,43,0,0,58,0,0,0,0
+L0268,W03,2026-03-27,Google Ads,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0269,W05,2026-05-26,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0270,W05,2026-05-31,Email Newsletter,Marketing Manager,201-1000,No,0,0,0,0,0,0,0,0,0
+L0271,W03,2026-03-29,LinkedIn Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0272,W01,2026-02-05,Organic Search,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0273,W02,2026-02-27,Google Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0274,W08,2026-09-08,Partner Referral,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0275,W04,2026-04-30,Organic Search,Founder/CEO,201-1000,Yes,1,22,0,1,55,0,0,0,0
+L0276,W04,2026-05-13,Email Newsletter,Founder/CEO,1-10,Yes,1,38,0,0,54,1,0,0,0
+L0277,W04,2026-04-25,Google Ads,Founder/CEO,51-200,No,0,0,0,0,0,0,0,0,0
+L0278,W07,2026-08-09,Organic Search,Student/Other,11-50,No,0,0,0,1,15,0,0,0,0
+L0279,W01,2026-02-01,LinkedIn Ads,Founder/CEO,201-1000,No,1,48,0,0,52,1,1,0,0
+L0280,W01,2026-02-14,Email Newsletter,Founder/CEO,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0281,W03,2026-04-11,LinkedIn Ads,Sales Manager,11-50,Yes,1,30,0,0,40,0,0,0,0
+L0282,W04,2026-04-24,LinkedIn Ads,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0283,W06,2026-06-27,LinkedIn Ads,Operations Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0284,W04,2026-05-10,Email Newsletter,Marketing Manager,51-200,Yes,1,28,0,0,45,0,0,0,0
+L0285,W04,2026-05-12,Organic Search,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0286,W08,2026-08-28,Email Newsletter,Marketing Manager,1-10,Yes,1,37,0,0,45,1,0,0,0
+L0287,W02,2026-02-22,Email Newsletter,Student/Other,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0288,W05,2026-06-11,Google Ads,Founder/CEO,201-1000,Yes,1,50,0,0,53,0,0,0,0
+L0289,W05,2026-06-01,Direct,Student/Other,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0290,W04,2026-05-09,Organic Search,Founder/CEO,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0291,W07,2026-07-30,Email Newsletter,Marketing Manager,1000+,Yes,1,28,0,0,45,0,0,0,0
+L0292,W03,2026-04-06,Google Ads,Analyst,51-200,Yes,1,41,0,0,47,0,0,0,0
+L0293,W08,2026-09-12,Email Newsletter,Operations Manager,51-200,No,1,36,0,0,44,0,0,0,0
+L0294,W03,2026-04-08,Email Newsletter,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0295,W05,2026-06-03,Google Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0296,W05,2026-05-29,Organic Search,Operations Manager,1-10,Yes,1,54,0,0,56,0,0,0,0
+L0297,W07,2026-08-14,Partner Referral,Analyst,51-200,Yes,1,33,0,0,49,0,0,0,0
+L0298,W04,2026-04-24,Organic Search,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0299,W03,2026-04-01,Partner Referral,Sales Manager,1-10,Yes,1,41,0,0,47,0,0,0,0
+L0300,W01,2026-01-27,Email Newsletter,Operations Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0301,W03,2026-03-26,Email Newsletter,Operations Manager,1000+,Yes,1,39,0,0,46,1,0,0,0
+L0302,W07,2026-08-11,Email Newsletter,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0303,W01,2026-02-13,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0304,W08,2026-08-29,Google Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0305,W05,2026-06-11,Email Newsletter,Analyst,11-50,Yes,1,41,0,0,47,0,0,0,0
+L0306,W02,2026-03-11,Organic Search,Founder/CEO,11-50,Yes,1,32,0,0,48,0,0,0,0
+L0307,W03,2026-04-05,Direct,Analyst,51-200,Yes,1,49,0,0,53,0,0,0,0
+L0308,W05,2026-05-26,Direct,Founder/CEO,11-50,Yes,1,31,0,0,41,0,0,0,0
+L0309,W03,2026-03-29,Email Newsletter,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0310,W01,2026-02-04,Organic Search,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0311,W06,2026-07-10,Google Ads,Marketing Manager,1000+,No,0,0,0,0,0,0,0,0,0
+L0312,W06,2026-07-07,Partner Referral,Marketing Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0313,W01,2026-01-31,Direct,Operations Manager,11-50,No,1,40,0,0,47,0,0,0,0
+L0314,W03,2026-04-11,Google Ads,Analyst,1-10,No,0,0,0,0,0,0,0,0,0
+L0315,W02,2026-03-03,Direct,Student/Other,11-50,No,1,22,0,0,40,0,0,0,0
+L0316,W06,2026-07-14,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0317,W06,2026-07-08,Organic Search,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0318,W06,2026-07-09,LinkedIn Ads,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0319,W08,2026-08-31,Partner Referral,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0320,W07,2026-07-26,Google Ads,Marketing Manager,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0321,W03,2026-04-11,Organic Search,Sales Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0322,W01,2026-01-29,Email Newsletter,Founder/CEO,1-10,No,0,0,0,1,15,0,0,0,0
+L0323,W05,2026-06-01,LinkedIn Ads,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0324,W08,2026-08-25,Google Ads,Analyst,1-10,Yes,1,51,0,0,54,0,0,0,0
+L0325,W08,2026-08-26,LinkedIn Ads,Operations Manager,11-50,Yes,1,45,0,0,50,0,0,0,0
+L0326,W02,2026-03-12,LinkedIn Ads,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0327,W02,2026-02-27,Email Newsletter,Sales Manager,11-50,Yes,1,29,1,0,71,0,0,0,0
+L0328,W01,2026-02-02,LinkedIn Ads,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0329,W02,2026-03-12,Email Newsletter,Marketing Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0330,W05,2026-06-09,Organic Search,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0331,W05,2026-05-26,Email Newsletter,Sales Manager,51-200,Yes,1,35,0,0,43,0,0,0,0
+L0332,W03,2026-04-03,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0333,W03,2026-04-07,LinkedIn Ads,Operations Manager,201-1000,Yes,1,24,0,0,36,1,0,0,0
+L0334,W07,2026-08-08,Email Newsletter,Operations Manager,1-10,Yes,1,36,0,0,52,0,0,0,0
+L0335,W04,2026-04-27,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0336,W07,2026-08-09,Partner Referral,Founder/CEO,51-200,Yes,1,25,0,0,42,0,0,0,0
+L0337,W08,2026-09-11,LinkedIn Ads,Analyst,201-1000,Yes,1,30,0,0,40,0,0,0,0
+L0338,W03,2026-04-02,Email Newsletter,Analyst,11-50,Yes,1,42,1,1,88,0,0,0,0
+L0339,W02,2026-02-22,Email Newsletter,Analyst,51-200,Yes,1,12,1,0,56,0,0,0,0
+L0340,W08,2026-09-11,Email Newsletter,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0341,W06,2026-07-09,LinkedIn Ads,Analyst,1-10,No,1,39,0,0,46,1,0,0,0
+L0342,W03,2026-04-05,LinkedIn Ads,Marketing Manager,1-10,Yes,1,37,0,1,60,0,0,0,0
+L0343,W05,2026-06-10,Google Ads,Sales Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0344,W05,2026-06-01,LinkedIn Ads,Marketing Manager,11-50,Yes,1,45,0,0,50,0,0,0,0
+L0345,W08,2026-09-09,Organic Search,Founder/CEO,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0346,W03,2026-04-12,Organic Search,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0347,W08,2026-09-09,Email Newsletter,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0348,W08,2026-08-26,Email Newsletter,Analyst,201-1000,No,0,0,0,1,15,0,0,0,0
+L0349,W02,2026-02-23,Direct,Sales Manager,1-10,Yes,1,27,0,0,44,0,0,0,0
+L0350,W02,2026-03-04,Direct,Sales Manager,1-10,No,0,0,0,1,15,0,0,0,0
+L0351,W05,2026-06-06,Email Newsletter,Marketing Manager,1-10,No,1,24,0,0,36,0,0,0,0
+L0352,W01,2026-01-28,Email Newsletter,Founder/CEO,201-1000,Yes,1,49,0,0,53,0,0,0,0
+L0353,W03,2026-04-10,Email Newsletter,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0354,W04,2026-05-01,Organic Search,Sales Manager,51-200,Yes,1,29,0,0,46,0,0,0,0
+L0355,W08,2026-08-31,Partner Referral,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0356,W08,2026-08-31,Email Newsletter,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0357,W02,2026-03-10,Email Newsletter,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0358,W08,2026-08-30,Google Ads,Founder/CEO,51-200,No,0,0,0,1,15,1,1,0,0
+L0359,W01,2026-02-02,LinkedIn Ads,Operations Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0360,W06,2026-06-26,Email Newsletter,Analyst,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0361,W07,2026-08-11,Partner Referral,Student/Other,201-1000,Yes,1,23,0,0,40,0,0,0,0
+L0362,W08,2026-09-02,LinkedIn Ads,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0363,W02,2026-02-25,LinkedIn Ads,Student/Other,11-50,No,0,0,0,1,15,0,0,0,0
+L0364,W08,2026-09-09,LinkedIn Ads,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0365,W01,2026-01-30,Google Ads,Analyst,51-200,No,0,0,0,0,0,0,0,0,0
+L0366,W05,2026-06-12,LinkedIn Ads,Founder/CEO,51-200,Yes,1,51,0,0,54,0,0,0,0
+L0367,W04,2026-04-29,LinkedIn Ads,Marketing Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0368,W03,2026-04-02,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0369,W01,2026-02-10,LinkedIn Ads,Founder/CEO,11-50,No,1,40,0,1,62,0,0,0,0
+L0370,W07,2026-08-13,Organic Search,Founder/CEO,51-200,Yes,1,32,0,0,48,0,0,0,0
+L0371,W03,2026-03-30,Email Newsletter,Sales Manager,11-50,Yes,1,44,0,0,49,1,1,0,0
+L0372,W06,2026-07-09,Organic Search,Operations Manager,11-50,Yes,1,28,0,0,39,0,0,0,0
+L0373,W04,2026-05-04,Organic Search,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0374,W03,2026-04-13,Direct,Analyst,11-50,Yes,1,35,0,0,43,0,0,0,0
+L0375,W08,2026-08-25,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0376,W01,2026-02-03,Google Ads,Marketing Manager,1-10,Yes,1,27,0,0,38,0,0,0,0
+L0377,W06,2026-06-25,Organic Search,Analyst,201-1000,No,0,0,0,0,0,0,0,0,0
+L0378,W06,2026-07-11,LinkedIn Ads,Analyst,51-200,Yes,1,48,0,1,67,0,0,0,0
+L0379,W04,2026-05-10,Direct,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0380,W03,2026-04-02,Google Ads,Analyst,51-200,Yes,1,48,0,0,52,0,0,0,0
+L0381,W01,2026-02-02,Email Newsletter,Student/Other,201-1000,Yes,1,27,1,0,63,0,0,0,0
+L0382,W08,2026-08-29,Google Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0383,W08,2026-08-26,Email Newsletter,Sales Manager,1-10,Yes,1,40,0,1,62,0,0,0,0
+L0384,W02,2026-02-25,Organic Search,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0385,W01,2026-02-12,Google Ads,Operations Manager,1-10,No,0,0,0,1,15,0,0,0,0
+L0386,W01,2026-02-08,Email Newsletter,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0387,W01,2026-01-26,Direct,Sales Manager,1000+,Yes,1,36,0,0,44,0,0,0,0
+L0388,W07,2026-08-03,Email Newsletter,Operations Manager,1-10,Yes,1,32,1,0,73,0,0,0,0
+L0389,W08,2026-08-27,Direct,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0390,W02,2026-03-03,Organic Search,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0391,W06,2026-07-13,LinkedIn Ads,Marketing Manager,51-200,Yes,1,54,0,0,56,0,0,0,0
+L0392,W02,2026-03-05,Email Newsletter,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0393,W03,2026-03-28,Email Newsletter,Student/Other,11-50,Yes,1,45,0,1,65,0,0,0,0
+L0394,W05,2026-06-01,LinkedIn Ads,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0395,W06,2026-07-12,LinkedIn Ads,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0396,W07,2026-08-10,Email Newsletter,Operations Manager,1000+,No,1,28,0,0,45,0,0,0,0
+L0397,W01,2026-01-28,LinkedIn Ads,Marketing Manager,11-50,No,1,37,0,1,60,0,0,0,0
+L0398,W02,2026-02-22,LinkedIn Ads,Marketing Manager,1-10,No,0,0,0,0,0,0,0,0,0
+L0399,W03,2026-03-30,Partner Referral,Analyst,1-10,No,1,37,0,0,45,1,1,0,0
+L0400,W03,2026-04-12,Partner Referral,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0401,W08,2026-09-01,Partner Referral,Student/Other,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0402,W07,2026-07-28,Email Newsletter,Marketing Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0403,W03,2026-04-01,Google Ads,Operations Manager,201-1000,Yes,1,52,0,0,55,0,0,0,0
+L0404,W08,2026-09-02,Organic Search,Analyst,201-1000,Yes,1,21,0,1,49,1,1,0,0
+L0405,W04,2026-05-05,LinkedIn Ads,Marketing Manager,201-1000,No,0,0,0,0,0,0,0,0,0
+L0406,W05,2026-06-09,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0407,W04,2026-05-09,Partner Referral,Student/Other,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0408,W02,2026-02-27,LinkedIn Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0409,W08,2026-09-13,Organic Search,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0410,W01,2026-02-13,Google Ads,Founder/CEO,1000+,Yes,1,28,0,0,39,0,0,0,0
+L0411,W02,2026-03-06,LinkedIn Ads,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0412,W02,2026-02-26,LinkedIn Ads,Analyst,1000+,Yes,1,26,0,1,58,0,0,0,0
+L0413,W03,2026-04-01,Google Ads,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0414,W02,2026-03-02,Organic Search,Sales Manager,51-200,No,1,24,0,0,41,0,0,0,0
+L0415,W01,2026-02-03,LinkedIn Ads,Analyst,11-50,Yes,1,33,0,0,42,0,0,0,0
+L0416,W06,2026-07-12,Google Ads,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0417,W08,2026-09-08,Google Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0418,W01,2026-02-13,Organic Search,Operations Manager,51-200,Yes,1,40,0,0,47,0,0,0,0
+L0419,W03,2026-03-30,Organic Search,Student/Other,1-10,Yes,1,36,0,0,44,0,0,0,0
+L0420,W05,2026-05-30,Email Newsletter,Marketing Manager,1000+,No,1,43,0,0,49,0,0,0,0
+L0421,W08,2026-09-09,LinkedIn Ads,Marketing Manager,1-10,Yes,1,49,0,0,53,0,0,0,0
+L0422,W06,2026-07-08,Organic Search,Founder/CEO,1-10,Yes,1,33,0,0,42,1,0,0,0
+L0423,W07,2026-08-08,Email Newsletter,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0424,W05,2026-05-27,Partner Referral,Marketing Manager,1-10,No,1,46,0,0,51,0,0,0,0
+L0425,W04,2026-05-04,Direct,Sales Manager,1000+,Yes,1,36,0,0,52,0,0,0,0
+L0426,W02,2026-02-26,LinkedIn Ads,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0427,W07,2026-08-05,Organic Search,Sales Manager,1-10,No,1,41,1,1,96,0,0,0,0
+L0428,W07,2026-07-31,Email Newsletter,Marketing Manager,51-200,Yes,1,33,0,0,49,1,1,1,11300
+L0429,W01,2026-02-03,Google Ads,Marketing Manager,51-200,Yes,1,23,0,0,35,0,0,0,0
+L0430,W06,2026-07-09,Email Newsletter,Sales Manager,201-1000,Yes,1,50,0,1,68,1,0,0,0
+L0431,W01,2026-01-27,Organic Search,Founder/CEO,201-1000,Yes,1,48,0,0,52,1,1,0,0
+L0432,W06,2026-06-30,Organic Search,Analyst,51-200,No,0,0,0,0,0,0,0,0,0
+L0433,W07,2026-07-29,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0434,W02,2026-02-23,Partner Referral,Operations Manager,11-50,Yes,1,25,0,0,42,1,0,0,0
+L0435,W04,2026-05-09,Partner Referral,Student/Other,51-200,Yes,1,31,0,1,63,0,0,0,0
+L0436,W01,2026-02-13,Organic Search,Sales Manager,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0437,W05,2026-06-02,Direct,Sales Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0438,W08,2026-09-08,Google Ads,Student/Other,51-200,Yes,1,35,0,0,43,0,0,0,0
+L0439,W01,2026-02-05,Email Newsletter,Marketing Manager,11-50,Yes,1,41,1,1,87,1,0,0,0
+L0440,W04,2026-05-10,Organic Search,Operations Manager,201-1000,Yes,1,36,0,0,52,0,0,0,0
+L0441,W08,2026-09-06,LinkedIn Ads,Analyst,1000+,Yes,1,52,0,0,55,0,0,0,0
+L0442,W03,2026-04-06,Direct,Marketing Manager,1-10,Yes,1,49,0,0,53,0,0,0,0
+L0443,W02,2026-03-07,Organic Search,Founder/CEO,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0444,W04,2026-04-29,Email Newsletter,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0445,W05,2026-06-02,LinkedIn Ads,Marketing Manager,11-50,Yes,1,38,0,0,45,0,0,0,0
+L0446,W06,2026-07-05,Google Ads,Founder/CEO,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0447,W03,2026-04-12,Email Newsletter,Sales Manager,1-10,Yes,1,44,0,0,49,1,0,0,0
+L0448,W08,2026-09-03,Partner Referral,Analyst,11-50,Yes,1,26,0,1,52,1,0,0,0
+L0449,W05,2026-06-11,LinkedIn Ads,Student/Other,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0450,W03,2026-04-08,Google Ads,Analyst,51-200,No,1,32,0,0,41,0,0,0,0
+L0451,W08,2026-09-06,LinkedIn Ads,Sales Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0452,W08,2026-09-12,LinkedIn Ads,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0453,W04,2026-05-06,Google Ads,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0454,W01,2026-02-09,Google Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,1,0,0,0
+L0455,W05,2026-05-28,LinkedIn Ads,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0456,W05,2026-05-27,Email Newsletter,Sales Manager,51-200,Yes,1,44,0,0,49,0,0,0,0
+L0457,W02,2026-03-14,Partner Referral,Marketing Manager,51-200,Yes,1,24,0,1,56,0,0,0,0
+L0458,W06,2026-07-02,Google Ads,Analyst,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0459,W07,2026-08-01,Email Newsletter,Sales Manager,11-50,No,1,26,0,0,43,0,0,0,0
+L0460,W01,2026-02-07,Organic Search,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0461,W06,2026-07-05,Partner Referral,Marketing Manager,201-1000,Yes,1,36,0,0,44,0,0,0,0
+L0462,W02,2026-02-26,Partner Referral,Operations Manager,51-200,No,1,21,0,0,39,0,0,0,0
+L0463,W06,2026-07-07,Direct,Analyst,1-10,No,1,44,1,0,74,0,0,0,0
+L0464,W04,2026-05-13,Organic Search,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0465,W01,2026-02-07,LinkedIn Ads,Student/Other,11-50,Yes,1,49,0,0,53,0,0,0,0
+L0466,W08,2026-09-09,Google Ads,Analyst,51-200,Yes,1,41,0,0,47,0,0,0,0
+L0467,W02,2026-03-06,Google Ads,Analyst,201-1000,Yes,1,35,0,1,66,0,0,0,0
+L0468,W05,2026-06-10,Direct,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0469,W02,2026-03-11,LinkedIn Ads,Marketing Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0470,W08,2026-08-25,LinkedIn Ads,Analyst,11-50,Yes,1,39,0,0,46,0,0,0,0
+L0471,W06,2026-07-12,Partner Referral,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0472,W07,2026-07-31,LinkedIn Ads,Operations Manager,201-1000,Yes,1,39,0,0,55,1,1,0,0
+L0473,W04,2026-04-29,Google Ads,Analyst,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0474,W04,2026-05-02,Email Newsletter,Marketing Manager,51-200,Yes,1,16,0,0,34,0,0,0,0
+L0475,W06,2026-06-25,Partner Referral,Analyst,11-50,Yes,1,32,0,0,41,0,0,0,0
+L0476,W07,2026-08-14,Google Ads,Student/Other,1-10,No,0,0,0,0,0,0,0,0,0
+L0477,W07,2026-08-08,Email Newsletter,Operations Manager,1-10,Yes,1,38,0,0,54,1,1,1,2900
+L0478,W01,2026-02-11,Email Newsletter,Founder/CEO,1-10,Yes,1,50,0,0,53,0,0,0,0
+L0479,W06,2026-07-02,Organic Search,Analyst,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0480,W01,2026-02-01,Organic Search,Founder/CEO,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0481,W03,2026-03-27,Email Newsletter,Analyst,51-200,Yes,1,46,0,0,51,0,0,0,0
+L0482,W07,2026-08-07,Organic Search,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0483,W03,2026-04-10,Google Ads,Analyst,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0484,W07,2026-07-26,Email Newsletter,Sales Manager,11-50,Yes,1,40,1,0,81,1,1,1,5700
+L0485,W04,2026-04-30,LinkedIn Ads,Marketing Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0486,W02,2026-02-26,Email Newsletter,Marketing Manager,11-50,Yes,1,36,0,0,52,0,0,0,0
+L0487,W03,2026-04-05,Email Newsletter,Founder/CEO,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0488,W05,2026-06-05,LinkedIn Ads,Founder/CEO,201-1000,No,1,41,0,0,47,0,0,0,0
+L0489,W07,2026-08-06,LinkedIn Ads,Operations Manager,1-10,Yes,1,33,0,0,49,0,0,0,0
+L0490,W05,2026-05-30,Partner Referral,Sales Manager,51-200,Yes,1,46,0,0,51,0,0,0,0
+L0491,W08,2026-09-10,Email Newsletter,Analyst,1000+,Yes,1,52,1,0,80,1,1,0,0
+L0492,W07,2026-07-25,Google Ads,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0493,W07,2026-08-11,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0494,W05,2026-06-05,LinkedIn Ads,Analyst,1000+,Yes,1,23,1,0,60,0,0,0,0
+L0495,W03,2026-04-08,Direct,Operations Manager,201-1000,Yes,1,39,0,0,46,0,0,0,0
+L0496,W04,2026-05-01,Google Ads,Founder/CEO,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0497,W01,2026-01-31,Email Newsletter,Marketing Manager,51-200,Yes,1,51,0,1,69,0,0,0,0
+L0498,W03,2026-03-26,LinkedIn Ads,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0499,W08,2026-08-29,LinkedIn Ads,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0500,W04,2026-05-09,Organic Search,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0501,W01,2026-02-10,Email Newsletter,Student/Other,1-10,No,1,52,0,0,55,0,0,0,0
+L0502,W06,2026-06-26,Email Newsletter,Student/Other,51-200,Yes,1,41,1,0,72,1,0,0,0
+L0503,W08,2026-09-04,LinkedIn Ads,Sales Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0504,W07,2026-08-12,Organic Search,Operations Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0505,W03,2026-03-28,Google Ads,Founder/CEO,11-50,Yes,1,29,0,0,39,0,0,0,0
+L0506,W04,2026-05-01,Partner Referral,Student/Other,1-10,Yes,1,35,0,0,51,0,0,0,0
+L0507,W05,2026-06-14,Organic Search,Marketing Manager,1000+,Yes,1,38,0,0,45,0,0,0,0
+L0508,W02,2026-02-26,LinkedIn Ads,Sales Manager,1000+,Yes,1,9,0,0,28,0,0,0,0
+L0509,W03,2026-04-02,Email Newsletter,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0510,W02,2026-03-02,Email Newsletter,Sales Manager,51-200,Yes,1,24,0,0,41,0,0,0,0
+L0511,W08,2026-08-27,Direct,Analyst,11-50,No,1,49,0,0,53,0,0,0,0
+L0512,W06,2026-07-04,Google Ads,Sales Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0513,W07,2026-08-05,Google Ads,Student/Other,1-10,No,0,0,0,0,0,0,0,0,0
+L0514,W07,2026-08-02,Google Ads,Student/Other,1-10,Yes,1,22,0,0,40,0,0,0,0
+L0515,W08,2026-09-10,Google Ads,Sales Manager,11-50,No,1,39,0,1,61,0,0,0,0
+L0516,W01,2026-02-11,Google Ads,Analyst,201-1000,No,0,0,0,0,0,0,0,0,0
+L0517,W08,2026-08-28,LinkedIn Ads,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0518,W01,2026-02-10,LinkedIn Ads,Operations Manager,11-50,Yes,1,43,0,0,49,1,0,0,0
+L0519,W04,2026-05-04,Email Newsletter,Operations Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0520,W05,2026-06-09,Organic Search,Analyst,11-50,Yes,1,37,0,0,45,1,0,0,0
+L0521,W03,2026-04-10,LinkedIn Ads,Marketing Manager,1-10,Yes,1,44,1,0,74,0,0,0,0
+L0522,W02,2026-03-02,Direct,Marketing Manager,51-200,Yes,1,31,1,0,73,0,0,0,0
+L0523,W02,2026-02-26,Organic Search,Operations Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0524,W07,2026-08-05,Organic Search,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0525,W03,2026-04-12,LinkedIn Ads,Founder/CEO,1000+,Yes,0,0,0,0,0,1,1,1,39400
+L0526,W03,2026-04-09,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0527,W08,2026-09-11,LinkedIn Ads,Sales Manager,1000+,No,0,0,0,0,0,0,0,0,0
+L0528,W02,2026-02-24,Google Ads,Analyst,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0529,W08,2026-09-08,Organic Search,Marketing Manager,201-1000,Yes,1,34,0,1,58,0,0,0,0
+L0530,W08,2026-09-07,Partner Referral,Sales Manager,51-200,Yes,1,41,0,0,47,0,0,0,0
+L0531,W05,2026-06-13,Email Newsletter,Student/Other,51-200,No,0,0,0,1,15,0,0,0,0
+L0532,W02,2026-03-05,Email Newsletter,Marketing Manager,51-200,No,1,36,0,0,52,0,0,0,0
+L0533,W02,2026-02-23,Email Newsletter,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0534,W03,2026-04-06,Direct,Sales Manager,1-10,Yes,1,50,0,1,68,0,0,0,0
+L0535,W05,2026-06-01,Direct,Analyst,1000+,Yes,1,28,0,0,39,1,0,0,0
+L0536,W02,2026-03-11,LinkedIn Ads,Analyst,51-200,No,1,23,0,0,40,1,1,1,10400
+L0537,W04,2026-05-11,Google Ads,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0538,W01,2026-01-30,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0539,W05,2026-06-13,Google Ads,Founder/CEO,1-10,Yes,1,48,0,0,52,0,0,0,0
+L0540,W01,2026-02-05,LinkedIn Ads,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0541,W06,2026-07-08,Email Newsletter,Marketing Manager,51-200,Yes,1,39,0,0,46,0,0,0,0
+L0542,W01,2026-02-14,Direct,Marketing Manager,11-50,Yes,1,49,1,0,78,0,0,0,0
+L0543,W02,2026-03-03,LinkedIn Ads,Marketing Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0544,W02,2026-02-22,Email Newsletter,Student/Other,11-50,Yes,1,38,0,0,54,0,0,0,0
+L0545,W07,2026-08-13,Email Newsletter,Operations Manager,51-200,Yes,1,22,0,0,40,0,0,0,0
+L0546,W01,2026-01-28,Email Newsletter,Operations Manager,11-50,Yes,1,38,0,0,45,0,0,0,0
+L0547,W04,2026-05-03,Partner Referral,Analyst,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0548,W05,2026-05-30,Google Ads,Founder/CEO,1-10,No,1,36,0,0,44,0,0,0,0
+L0549,W05,2026-06-12,Google Ads,Founder/CEO,11-50,Yes,0,0,0,0,0,1,1,0,0
+L0550,W06,2026-06-26,Email Newsletter,Founder/CEO,11-50,Yes,1,51,1,0,79,1,0,0,0
+L0551,W07,2026-08-14,Organic Search,Operations Manager,51-200,Yes,1,37,0,0,53,0,0,0,0
+L0552,W04,2026-04-25,Email Newsletter,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0553,W07,2026-08-01,Email Newsletter,Student/Other,51-200,Yes,1,37,0,0,53,0,0,0,0
+L0554,W03,2026-04-07,LinkedIn Ads,Analyst,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0555,W08,2026-09-14,Google Ads,Sales Manager,11-50,Yes,1,47,0,0,51,0,0,0,0
+L0556,W05,2026-06-02,Google Ads,Operations Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0557,W06,2026-07-13,Direct,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0558,W08,2026-09-02,Organic Search,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0559,W07,2026-07-29,Organic Search,Student/Other,11-50,No,1,37,0,0,53,0,0,0,0
+L0560,W07,2026-08-09,Organic Search,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0561,W05,2026-06-09,Organic Search,Sales Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0562,W01,2026-02-10,Email Newsletter,Marketing Manager,51-200,Yes,1,28,0,0,39,0,0,0,0
+L0563,W04,2026-05-10,LinkedIn Ads,Marketing Manager,51-200,Yes,1,28,0,1,60,0,0,0,0
+L0564,W02,2026-03-12,LinkedIn Ads,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0565,W08,2026-09-09,Google Ads,Marketing Manager,51-200,Yes,1,25,0,0,37,0,0,0,0
+L0566,W02,2026-03-01,Organic Search,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0567,W02,2026-03-08,Google Ads,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0568,W02,2026-02-26,LinkedIn Ads,Marketing Manager,1-10,Yes,1,35,0,0,51,0,0,0,0
+L0569,W06,2026-06-27,Organic Search,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0570,W05,2026-05-30,LinkedIn Ads,Analyst,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0571,W08,2026-09-03,Email Newsletter,Operations Manager,1-10,No,1,51,0,0,54,0,0,0,0
+L0572,W04,2026-05-08,LinkedIn Ads,Analyst,51-200,No,0,0,0,0,0,0,0,0,0
+L0573,W03,2026-03-26,LinkedIn Ads,Operations Manager,201-1000,Yes,1,39,0,0,46,0,0,0,0
+L0574,W01,2026-02-10,Google Ads,Student/Other,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0575,W01,2026-02-05,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0576,W03,2026-04-05,Organic Search,Founder/CEO,51-200,Yes,1,40,0,0,47,0,0,0,0
+L0577,W08,2026-08-30,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0578,W05,2026-06-03,Email Newsletter,Founder/CEO,201-1000,Yes,1,54,1,0,81,0,0,0,0
+L0579,W08,2026-08-29,Organic Search,Sales Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0580,W01,2026-01-26,LinkedIn Ads,Founder/CEO,1000+,No,1,31,0,1,56,0,0,0,0
+L0581,W01,2026-02-06,Google Ads,Marketing Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0582,W07,2026-07-27,Direct,Analyst,201-1000,No,0,0,0,0,0,0,0,0,0
+L0583,W01,2026-02-11,Partner Referral,Sales Manager,1-10,No,0,0,0,0,0,0,0,0,0
+L0584,W01,2026-01-26,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0585,W04,2026-05-11,LinkedIn Ads,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0586,W08,2026-08-28,Google Ads,Analyst,11-50,No,0,0,0,0,0,0,0,0,0
+L0587,W06,2026-07-06,Email Newsletter,Sales Manager,11-50,No,1,51,0,0,54,0,0,0,0
+L0588,W01,2026-01-25,LinkedIn Ads,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0589,W07,2026-08-12,Email Newsletter,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0590,W07,2026-08-05,Direct,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0591,W07,2026-07-27,Organic Search,Analyst,201-1000,Yes,1,24,0,0,41,0,0,0,0
+L0592,W08,2026-09-14,Direct,Sales Manager,201-1000,Yes,1,58,0,0,59,0,0,0,0
+L0593,W02,2026-03-09,Direct,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0594,W08,2026-09-13,LinkedIn Ads,Operations Manager,1-10,Yes,1,39,0,0,46,0,0,0,0
+L0595,W03,2026-04-08,Google Ads,Student/Other,11-50,Yes,1,40,0,0,47,0,0,0,0
+L0596,W07,2026-08-06,Email Newsletter,Sales Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0597,W05,2026-06-02,Organic Search,Operations Manager,1-10,Yes,1,23,0,0,35,1,0,0,0
+L0598,W07,2026-08-09,LinkedIn Ads,Sales Manager,11-50,Yes,1,25,0,0,42,0,0,0,0
+L0599,W06,2026-07-11,Google Ads,Operations Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0600,W06,2026-07-11,Email Newsletter,Operations Manager,1000+,Yes,1,37,1,0,70,0,0,0,0
+L0601,W05,2026-05-26,LinkedIn Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0602,W07,2026-07-25,Email Newsletter,Operations Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0603,W06,2026-07-10,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0604,W02,2026-03-10,LinkedIn Ads,Operations Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0605,W07,2026-08-13,Organic Search,Operations Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0606,W05,2026-05-25,Email Newsletter,Operations Manager,1-10,Yes,1,45,0,0,50,0,0,0,0
+L0607,W03,2026-03-31,Google Ads,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0608,W05,2026-05-30,Email Newsletter,Founder/CEO,11-50,Yes,1,27,0,0,38,0,0,0,0
+L0609,W08,2026-09-08,Partner Referral,Sales Manager,51-200,No,1,39,0,0,46,0,0,0,0
+L0610,W07,2026-08-01,Email Newsletter,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0611,W07,2026-08-13,Partner Referral,Marketing Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0612,W04,2026-04-30,Organic Search,Founder/CEO,201-1000,Yes,1,41,0,0,56,0,0,0,0
+L0613,W07,2026-08-02,Organic Search,Analyst,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0614,W04,2026-05-08,Google Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0615,W06,2026-06-30,Email Newsletter,Analyst,11-50,Yes,1,41,1,0,72,1,1,0,0
+L0616,W06,2026-07-01,LinkedIn Ads,Founder/CEO,11-50,Yes,1,44,1,0,74,0,0,0,0
+L0617,W02,2026-03-05,Partner Referral,Analyst,1-10,Yes,1,33,0,1,64,1,1,0,0
+L0618,W03,2026-04-11,Direct,Founder/CEO,201-1000,Yes,1,28,0,0,39,1,1,0,0
+L0619,W01,2026-02-14,LinkedIn Ads,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0620,W02,2026-02-23,Email Newsletter,Operations Manager,1000+,No,1,20,0,0,38,0,0,0,0
+L0621,W04,2026-05-09,Google Ads,Student/Other,201-1000,Yes,1,34,0,0,50,0,0,0,0
+L0622,W04,2026-05-08,Partner Referral,Founder/CEO,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0623,W02,2026-02-28,Google Ads,Founder/CEO,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0624,W04,2026-05-09,Organic Search,Operations Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0625,W05,2026-06-07,Partner Referral,Analyst,51-200,Yes,1,50,1,0,78,0,0,0,0
+L0626,W02,2026-02-28,Email Newsletter,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0627,W03,2026-04-02,Google Ads,Founder/CEO,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0628,W03,2026-04-01,Email Newsletter,Founder/CEO,11-50,Yes,1,40,0,0,47,0,0,0,0
+L0629,W05,2026-06-14,Partner Referral,Student/Other,11-50,No,1,49,0,0,53,0,0,0,0
+L0630,W03,2026-04-05,Email Newsletter,Founder/CEO,11-50,Yes,1,45,0,1,65,1,0,0,0
+L0631,W06,2026-07-05,Organic Search,Founder/CEO,1-10,Yes,1,37,0,0,45,0,0,0,0
+L0632,W03,2026-04-01,Partner Referral,Student/Other,11-50,Yes,1,33,0,1,57,0,0,0,0
+L0633,W04,2026-05-11,Organic Search,Founder/CEO,201-1000,Yes,1,32,0,0,48,1,1,0,0
+L0634,W04,2026-05-11,Google Ads,Marketing Manager,51-200,Yes,1,29,0,0,46,0,0,0,0
+L0635,W02,2026-02-26,Email Newsletter,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0636,W06,2026-06-30,Organic Search,Marketing Manager,11-50,Yes,1,52,1,0,80,0,0,0,0
+L0637,W02,2026-02-25,Email Newsletter,Marketing Manager,11-50,Yes,1,35,0,0,51,0,0,0,0
+L0638,W03,2026-04-09,Email Newsletter,Founder/CEO,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0639,W07,2026-07-25,Email Newsletter,Analyst,201-1000,Yes,1,11,0,0,30,0,0,0,0
+L0640,W08,2026-09-09,LinkedIn Ads,Analyst,1-10,Yes,1,48,0,0,52,0,0,0,0
+L0641,W06,2026-07-01,LinkedIn Ads,Marketing Manager,51-200,Yes,1,39,0,0,46,1,0,0,0
+L0642,W08,2026-09-11,Partner Referral,Operations Manager,201-1000,Yes,1,47,0,0,51,0,0,0,0
+L0643,W07,2026-07-26,Partner Referral,Marketing Manager,51-200,Yes,1,16,0,0,34,0,0,0,0
+L0644,W04,2026-05-08,Partner Referral,Student/Other,201-1000,Yes,1,25,0,0,42,0,0,0,0
+L0645,W07,2026-07-29,LinkedIn Ads,Marketing Manager,11-50,No,1,31,0,0,48,0,0,0,0
+L0646,W03,2026-04-08,Email Newsletter,Operations Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0647,W04,2026-04-28,LinkedIn Ads,Sales Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0648,W05,2026-06-05,Direct,Operations Manager,201-1000,Yes,1,51,1,0,79,0,0,0,0
+L0649,W08,2026-09-13,Google Ads,Sales Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0650,W07,2026-08-11,Email Newsletter,Analyst,201-1000,Yes,1,31,0,0,48,1,0,0,0
+L0651,W04,2026-04-30,Partner Referral,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0652,W06,2026-07-10,LinkedIn Ads,Student/Other,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0653,W02,2026-03-09,Email Newsletter,Founder/CEO,201-1000,Yes,1,36,0,0,52,0,0,0,0
+L0654,W07,2026-08-03,LinkedIn Ads,Analyst,51-200,Yes,1,34,0,0,50,0,0,0,0
+L0655,W05,2026-06-09,Email Newsletter,Analyst,11-50,Yes,1,45,0,0,50,0,0,0,0
+L0656,W05,2026-06-12,Partner Referral,Student/Other,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0657,W07,2026-08-01,Google Ads,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0658,W06,2026-06-30,LinkedIn Ads,Sales Manager,51-200,Yes,1,51,0,0,54,0,0,0,0
+L0659,W01,2026-01-30,Organic Search,Sales Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0660,W03,2026-03-26,Partner Referral,Sales Manager,11-50,Yes,1,26,0,0,37,0,0,0,0
+L0661,W02,2026-03-12,Google Ads,Operations Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0662,W06,2026-07-06,Organic Search,Student/Other,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0663,W01,2026-02-10,Email Newsletter,Student/Other,11-50,Yes,1,26,0,1,52,0,0,0,0
+L0664,W02,2026-02-24,Organic Search,Founder/CEO,11-50,Yes,1,42,0,0,57,0,0,0,0
+L0665,W05,2026-06-03,Email Newsletter,Operations Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0666,W06,2026-07-12,Google Ads,Analyst,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0667,W05,2026-05-31,Email Newsletter,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0668,W07,2026-08-14,Partner Referral,Marketing Manager,1-10,Yes,1,36,0,0,52,0,0,0,0
+L0669,W08,2026-09-09,LinkedIn Ads,Founder/CEO,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0670,W02,2026-02-27,Email Newsletter,Analyst,11-50,Yes,1,29,0,1,61,0,0,0,0
+L0671,W08,2026-09-04,Google Ads,Sales Manager,51-200,Yes,1,52,0,0,55,0,0,0,0
+L0672,W05,2026-05-30,Organic Search,Founder/CEO,11-50,Yes,1,55,0,0,57,1,0,0,0
+L0673,W06,2026-07-03,Email Newsletter,Student/Other,11-50,Yes,1,48,0,0,52,0,0,0,0
+L0674,W01,2026-01-28,Google Ads,Student/Other,11-50,Yes,1,40,0,0,47,0,0,0,0
+L0675,W05,2026-06-03,Google Ads,Student/Other,51-200,No,0,0,0,0,0,0,0,0,0
+L0676,W06,2026-07-13,Email Newsletter,Analyst,51-200,Yes,1,37,0,1,60,0,0,0,0
+L0677,W05,2026-06-13,Organic Search,Sales Manager,11-50,Yes,1,32,1,0,66,0,0,0,0
+L0678,W01,2026-01-29,Organic Search,Sales Manager,201-1000,No,1,27,1,1,78,0,0,0,0
+L0679,W05,2026-06-14,Organic Search,Founder/CEO,51-200,Yes,1,37,0,0,45,1,0,0,0
+L0680,W08,2026-09-07,Email Newsletter,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0681,W06,2026-07-14,Email Newsletter,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0682,W02,2026-03-08,Google Ads,Operations Manager,201-1000,No,1,37,0,1,68,0,0,0,0
+L0683,W08,2026-09-02,Google Ads,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0684,W08,2026-09-11,Direct,Analyst,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0685,W02,2026-03-05,Google Ads,Sales Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0686,W07,2026-07-25,Partner Referral,Sales Manager,51-200,Yes,1,44,0,1,74,0,0,0,0
+L0687,W04,2026-05-13,Direct,Marketing Manager,11-50,No,1,23,0,1,55,1,0,0,0
+L0688,W05,2026-06-13,Direct,Marketing Manager,51-200,No,1,50,0,0,53,0,0,0,0
+L0689,W04,2026-05-09,Organic Search,Analyst,11-50,No,0,0,0,1,15,0,0,0,0
+L0690,W07,2026-07-28,Email Newsletter,Founder/CEO,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0691,W08,2026-09-06,Email Newsletter,Marketing Manager,1000+,Yes,1,24,0,0,36,0,0,0,0
+L0692,W07,2026-08-01,Organic Search,Analyst,11-50,Yes,1,28,0,0,45,0,0,0,0
+L0693,W08,2026-09-14,Email Newsletter,Operations Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0694,W08,2026-08-30,Email Newsletter,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0695,W01,2026-02-13,Organic Search,Sales Manager,201-1000,No,1,40,0,0,47,0,0,0,0
+L0696,W03,2026-03-31,Email Newsletter,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0697,W06,2026-07-11,LinkedIn Ads,Operations Manager,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0698,W05,2026-05-27,Direct,Sales Manager,1-10,Yes,1,46,0,0,51,0,0,0,0
+L0699,W01,2026-02-08,Google Ads,Marketing Manager,11-50,Yes,0,0,0,1,15,0,0,0,0
+L0700,W01,2026-02-11,LinkedIn Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0701,W05,2026-06-07,LinkedIn Ads,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0702,W05,2026-06-14,Email Newsletter,Marketing Manager,51-200,Yes,1,51,0,0,54,0,0,0,0
+L0703,W02,2026-03-11,Direct,Analyst,11-50,Yes,1,34,0,0,50,0,0,0,0
+L0704,W02,2026-03-02,Direct,Marketing Manager,201-1000,Yes,1,33,0,0,49,1,1,1,30600
+L0705,W02,2026-03-08,LinkedIn Ads,Operations Manager,51-200,Yes,1,22,0,0,40,0,0,0,0
+L0706,W05,2026-06-07,Direct,Founder/CEO,11-50,Yes,1,42,1,0,73,0,0,0,0
+L0707,W01,2026-01-29,LinkedIn Ads,Founder/CEO,201-1000,Yes,1,24,0,0,36,0,0,0,0
+L0708,W05,2026-06-12,Email Newsletter,Marketing Manager,11-50,No,1,31,0,0,41,0,0,0,0
+L0709,W04,2026-05-06,Google Ads,Analyst,1-10,Yes,1,21,0,0,39,0,0,0,0
+L0710,W04,2026-05-11,LinkedIn Ads,Student/Other,51-200,Yes,1,16,1,0,59,0,0,0,0
+L0711,W06,2026-07-04,LinkedIn Ads,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0712,W05,2026-06-08,Email Newsletter,Marketing Manager,11-50,Yes,1,44,0,0,49,0,0,0,0
+L0713,W06,2026-07-14,Organic Search,Student/Other,11-50,No,0,0,0,0,0,0,0,0,0
+L0714,W07,2026-08-13,Google Ads,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0715,W08,2026-08-28,Google Ads,Marketing Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0716,W07,2026-08-13,LinkedIn Ads,Marketing Manager,11-50,Yes,1,21,0,0,39,0,0,0,0
+L0717,W05,2026-05-29,LinkedIn Ads,Operations Manager,51-200,Yes,1,49,0,0,53,0,0,0,0
+L0718,W04,2026-04-25,Direct,Operations Manager,1000+,Yes,1,40,0,0,56,0,0,0,0
+L0719,W02,2026-03-05,Email Newsletter,Operations Manager,1-10,Yes,1,28,0,0,45,1,0,0,0
+L0720,W05,2026-06-08,Google Ads,Student/Other,51-200,Yes,1,41,0,0,47,0,0,0,0
+L0721,W02,2026-02-26,Partner Referral,Founder/CEO,51-200,Yes,1,30,0,0,47,0,0,0,0
+L0722,W08,2026-08-25,LinkedIn Ads,Sales Manager,201-1000,No,0,0,0,1,15,0,0,0,0
+L0723,W07,2026-08-12,Direct,Founder/CEO,11-50,Yes,1,23,0,0,40,0,0,0,0
+L0724,W01,2026-01-25,LinkedIn Ads,Sales Manager,11-50,No,0,0,0,1,15,0,0,0,0
+L0725,W07,2026-07-26,Email Newsletter,Marketing Manager,1-10,Yes,1,38,0,1,69,1,1,0,0
+L0726,W01,2026-02-12,Organic Search,Marketing Manager,51-200,Yes,1,44,0,0,49,1,1,0,0
+L0727,W06,2026-07-13,Organic Search,Sales Manager,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0728,W01,2026-01-30,Partner Referral,Operations Manager,1-10,No,1,34,0,0,43,0,0,0,0
+L0729,W04,2026-05-13,Partner Referral,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0730,W06,2026-07-02,Google Ads,Founder/CEO,201-1000,No,0,0,0,0,0,0,0,0,0
+L0731,W06,2026-07-13,Google Ads,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0732,W04,2026-04-30,Organic Search,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0733,W08,2026-09-10,LinkedIn Ads,Analyst,51-200,Yes,1,43,0,0,49,0,0,0,0
+L0734,W07,2026-08-12,Partner Referral,Analyst,11-50,Yes,1,22,0,0,40,0,0,0,0
+L0735,W02,2026-03-13,Google Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0736,W06,2026-07-11,Email Newsletter,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0737,W06,2026-07-03,Email Newsletter,Founder/CEO,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0738,W03,2026-04-13,Email Newsletter,Operations Manager,51-200,Yes,1,23,1,0,60,1,1,1,11100
+L0739,W06,2026-06-28,LinkedIn Ads,Marketing Manager,51-200,Yes,1,58,0,0,59,0,0,0,0
+L0740,W08,2026-09-02,Partner Referral,Marketing Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0741,W07,2026-08-08,Email Newsletter,Marketing Manager,1-10,Yes,1,31,0,0,48,0,0,0,0
+L0742,W07,2026-07-25,Direct,Founder/CEO,201-1000,Yes,1,26,0,0,43,0,0,0,0
+L0743,W06,2026-07-01,Direct,Sales Manager,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0744,W03,2026-03-31,Direct,Marketing Manager,201-1000,Yes,1,17,0,0,31,0,0,0,0
+L0745,W07,2026-08-11,Email Newsletter,Analyst,11-50,Yes,1,39,0,0,55,0,0,0,0
+L0746,W03,2026-03-31,Email Newsletter,Student/Other,201-1000,No,1,38,0,0,45,0,0,0,0
+L0747,W05,2026-06-03,Partner Referral,Marketing Manager,11-50,Yes,1,30,0,0,40,0,0,0,0
+L0748,W03,2026-03-25,Direct,Student/Other,1-10,Yes,1,45,0,0,50,0,0,0,0
+L0749,W03,2026-04-04,Organic Search,Marketing Manager,11-50,No,0,0,0,1,15,0,0,0,0
+L0750,W02,2026-02-28,Google Ads,Student/Other,1-10,Yes,1,23,1,0,65,0,0,0,0
+L0751,W08,2026-09-07,LinkedIn Ads,Student/Other,11-50,Yes,1,37,0,1,60,0,0,0,0
+L0752,W02,2026-03-14,Google Ads,Marketing Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0753,W01,2026-02-12,LinkedIn Ads,Analyst,201-1000,No,0,0,0,0,0,0,0,0,0
+L0754,W08,2026-08-27,LinkedIn Ads,Student/Other,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0755,W05,2026-05-30,Organic Search,Student/Other,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0756,W04,2026-05-07,LinkedIn Ads,Student/Other,201-1000,Yes,0,0,0,1,15,0,0,0,0
+L0757,W06,2026-06-30,LinkedIn Ads,Operations Manager,201-1000,No,0,0,0,0,0,0,0,0,0
+L0758,W04,2026-05-14,LinkedIn Ads,Marketing Manager,51-200,No,0,0,0,0,0,0,0,0,0
+L0759,W02,2026-03-14,Email Newsletter,Analyst,51-200,Yes,1,41,1,0,81,0,0,0,0
+L0760,W06,2026-07-04,Direct,Operations Manager,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0761,W02,2026-03-01,LinkedIn Ads,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0762,W05,2026-05-26,Partner Referral,Sales Manager,1000+,Yes,1,40,0,0,47,0,0,0,0
+L0763,W08,2026-08-30,Direct,Operations Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0764,W08,2026-09-09,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0765,W03,2026-03-28,LinkedIn Ads,Analyst,1-10,Yes,0,0,0,1,15,0,0,0,0
+L0766,W07,2026-08-04,Google Ads,Marketing Manager,1000+,Yes,1,28,0,0,45,0,0,0,0
+L0767,W05,2026-05-28,Direct,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0768,W04,2026-05-11,Organic Search,Analyst,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0769,W02,2026-03-14,Direct,Founder/CEO,201-1000,Yes,1,22,0,0,40,0,0,0,0
+L0770,W04,2026-05-13,LinkedIn Ads,Founder/CEO,1000+,Yes,0,0,0,1,15,0,0,0,0
+L0771,W06,2026-06-24,Email Newsletter,Sales Manager,1-10,No,0,0,0,0,0,0,0,0,0
+L0772,W08,2026-09-13,Partner Referral,Student/Other,201-1000,Yes,1,45,1,1,90,0,0,0,0
+L0773,W01,2026-01-26,Email Newsletter,Analyst,201-1000,Yes,1,20,0,0,33,0,0,0,0
+L0774,W06,2026-06-29,Direct,Sales Manager,1-10,Yes,1,48,1,0,77,0,0,0,0
+L0775,W07,2026-08-11,Organic Search,Marketing Manager,201-1000,Yes,1,25,0,0,42,0,0,0,0
+L0776,W08,2026-08-27,Direct,Marketing Manager,11-50,Yes,1,42,0,0,48,0,0,0,0
+L0777,W04,2026-05-11,Email Newsletter,Founder/CEO,51-200,Yes,1,18,0,0,36,0,0,0,0
+L0778,W01,2026-02-11,Email Newsletter,Student/Other,51-200,Yes,1,21,0,0,34,0,0,0,0
+L0779,W03,2026-04-02,LinkedIn Ads,Analyst,11-50,Yes,1,40,0,0,47,0,0,0,0
+L0780,W07,2026-08-08,LinkedIn Ads,Marketing Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0781,W08,2026-09-08,Direct,Analyst,1-10,Yes,1,20,0,0,33,0,0,0,0
+L0782,W06,2026-07-10,LinkedIn Ads,Sales Manager,1-10,Yes,0,0,0,0,0,0,0,0,0
+L0783,W01,2026-02-02,LinkedIn Ads,Analyst,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0784,W01,2026-02-14,LinkedIn Ads,Marketing Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0785,W04,2026-05-09,LinkedIn Ads,Operations Manager,11-50,Yes,0,0,0,0,0,0,0,0,0
+L0786,W05,2026-06-03,Direct,Student/Other,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0787,W01,2026-02-04,Email Newsletter,Sales Manager,51-200,Yes,1,27,0,0,38,0,0,0,0
+L0788,W06,2026-06-30,Google Ads,Operations Manager,51-200,Yes,0,0,0,0,0,0,0,0,0
+L0789,W05,2026-06-10,LinkedIn Ads,Student/Other,1000+,No,1,34,0,1,58,1,0,0,0
+L0790,W01,2026-02-01,Partner Referral,Marketing Manager,11-50,No,0,0,0,0,0,0,0,0,0
+L0791,W01,2026-01-30,Email Newsletter,Marketing Manager,201-1000,No,1,31,1,0,66,0,0,0,0
+L0792,W04,2026-05-06,Email Newsletter,Operations Manager,1-10,Yes,1,28,0,1,60,0,0,0,0
+L0793,W06,2026-07-09,Google Ads,Sales Manager,51-200,Yes,1,49,0,1,68,0,0,0,0
+L0794,W07,2026-08-03,Google Ads,Marketing Manager,1000+,Yes,0,0,0,0,0,0,0,0,0
+L0795,W04,2026-05-02,Google Ads,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
+L0796,W03,2026-04-13,LinkedIn Ads,Analyst,51-200,Yes,1,37,0,1,60,0,0,0,0
+L0797,W08,2026-09-03,Email Newsletter,Sales Manager,51-200,Yes,1,56,1,0,82,0,0,0,0
+L0798,W04,2026-05-11,Partner Referral,Sales Manager,11-50,Yes,1,17,0,0,35,0,0,0,0
+L0799,W03,2026-04-03,Email Newsletter,Analyst,51-200,Yes,0,0,0,1,15,0,0,0,0
+L0800,W04,2026-04-25,Partner Referral,Founder/CEO,201-1000,Yes,0,0,0,0,0,0,0,0,0
